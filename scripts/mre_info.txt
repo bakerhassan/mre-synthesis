@@ -1,0 +1,436 @@
+2026-10-09 21:05:30.172134: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:05:30.175366: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:05:30.186472: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-09 21:05:30.204331: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-09 21:05:30.209764: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-10-09 21:05:30.223929: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-09 21:05:31.712918: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-10-09 21:05:58.298910: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2343] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+[INFO] Found 506 subject folders in /work/cniel/mre_data/CODEX_Subset
+[INFO] CODEX_0024_01: N4 + brain extraction (native space)
+[INFO] CODEX_0024_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0024_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0024_01: native brain volume 1694 mL
+[DONE] CODEX_0024_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0024_01
+
+[INFO] CODEX_0025_01: N4 + brain extraction (native space)
+[INFO] CODEX_0025_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0025_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0025_01: native brain volume 1455 mL
+[DONE] CODEX_0025_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0025_01
+
+[INFO] CODEX_0026_01: N4 + brain extraction (native space)
+Traceback (most recent call last):
+  File "/work/cniel/mre_synthesis2/scripts/preprocess_mre.py", line 247, in <module>
+    process_dataset(root_dir, sri_path, output_base_dir, register_mre=REGISTER_MRE)
+  File "/work/cniel/mre_synthesis2/scripts/preprocess_mre.py", line 226, in process_dataset
+    register_and_warp_all(
+  File "/work/cniel/mre_synthesis2/scripts/preprocess_mre.py", line 157, in register_and_warp_all
+    t1_n4, mask_native = extract_brain(t1)
+  File "/work/cniel/mre_synthesis2/scripts/preprocess_mre.py", line 105, in extract_brain
+    t1_n4 = ants.n4_bias_field_correction(t1)
+  File "/work/cniel/.conda/pre/lib/python3.10/site-packages/ants/ops/bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+KeyboardInterrupt
+2026-10-09 21:08:11.428189: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:08:11.431517: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:08:11.442631: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-09 21:08:11.460278: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-09 21:08:11.465665: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-10-09 21:08:11.480018: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-09 21:08:13.180629: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-10-09 21:08:31.101454: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2343] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b813d405120> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b813c9af7f0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[INFO] Found 31 subject folders in /work/cniel/mci_data/
+[INFO] CODEX_0356_01: N4 + brain extraction (native space)
+[INFO] CODEX_0356_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0356_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0356_01: native brain volume 1253 mL
+[DONE] CODEX_0356_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0356_01
+
+[INFO] CODEX_0357_01: N4 + brain extraction (native space)
+[INFO] CODEX_0357_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0357_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0357_01: native brain volume 1284 mL
+[DONE] CODEX_0357_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0357_01
+
+[INFO] CODEX_0358_01: N4 + brain extraction (native space)
+[INFO] CODEX_0358_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0358_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0358_01: native brain volume 1379 mL
+[DONE] CODEX_0358_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0358_01
+
+[INFO] CODEX_0359_01: N4 + brain extraction (native space)
+[INFO] CODEX_0359_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0359_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0359_01: native brain volume 1580 mL
+[DONE] CODEX_0359_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0359_01
+
+[INFO] CODEX_0360_01: N4 + brain extraction (native space)
+[INFO] CODEX_0360_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0360_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0360_01: native brain volume 1425 mL
+[DONE] CODEX_0360_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0360_01
+
+[INFO] CODEX_0361_01: N4 + brain extraction (native space)
+[INFO] CODEX_0361_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0361_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0361_01: native brain volume 1625 mL
+[DONE] CODEX_0361_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0361_01
+
+[INFO] CODEX_0362_01: N4 + brain extraction (native space)
+[INFO] CODEX_0362_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0362_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0362_01: native brain volume 1237 mL
+[DONE] CODEX_0362_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0362_01
+
+[INFO] CODEX_0363_01: N4 + brain extraction (native space)
+[INFO] CODEX_0363_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0363_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0363_01: native brain volume 1250 mL
+[DONE] CODEX_0363_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0363_01
+
+[INFO] CODEX_0364_01: N4 + brain extraction (native space)
+[INFO] CODEX_0364_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0364_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0364_01: native brain volume 1381 mL
+[DONE] CODEX_0364_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0364_01
+
+[INFO] CODEX_0365_01: N4 + brain extraction (native space)
+[INFO] CODEX_0365_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0365_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0365_01: native brain volume 1313 mL
+[DONE] CODEX_0365_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0365_01
+
+[INFO] CODEX_0366_01: N4 + brain extraction (native space)
+[INFO] CODEX_0366_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0366_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0366_01: native brain volume 1230 mL
+[DONE] CODEX_0366_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0366_01
+
+[INFO] CODEX_0367_01: N4 + brain extraction (native space)
+[INFO] CODEX_0367_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0367_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0367_01: native brain volume 1267 mL
+[DONE] CODEX_0367_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0367_01
+
+[INFO] CODEX_0368_01: N4 + brain extraction (native space)
+[INFO] CODEX_0368_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0368_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0368_01: native brain volume 1314 mL
+[DONE] CODEX_0368_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0368_01
+
+[INFO] CODEX_0369_01: N4 + brain extraction (native space)
+[INFO] CODEX_0369_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0369_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0369_01: native brain volume 1342 mL
+[DONE] CODEX_0369_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0369_01
+
+[INFO] CODEX_0370_01: N4 + brain extraction (native space)
+[INFO] CODEX_0370_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0370_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0370_01: native brain volume 1415 mL
+[DONE] CODEX_0370_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0370_01
+
+[INFO] CODEX_0371_01: N4 + brain extraction (native space)
+[INFO] CODEX_0371_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0371_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0371_01: native brain volume 1613 mL
+[DONE] CODEX_0371_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0371_01
+
+[INFO] CODEX_0372_01: N4 + brain extraction (native space)
+[INFO] CODEX_0372_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0372_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0372_01: native brain volume 1269 mL
+[DONE] CODEX_0372_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0372_01
+
+[INFO] CODEX_0373_01: N4 + brain extraction (native space)
+[INFO] CODEX_0373_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0373_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0373_01: native brain volume 1533 mL
+[DONE] CODEX_0373_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0373_01
+
+[INFO] CODEX_0374_01: N4 + brain extraction (native space)
+[INFO] CODEX_0374_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0374_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0374_01: native brain volume 1278 mL
+[DONE] CODEX_0374_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0374_01
+
+[INFO] CODEX_0375_01: N4 + brain extraction (native space)
+[INFO] CODEX_0375_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0375_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0375_01: native brain volume 1469 mL
+[DONE] CODEX_0375_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0375_01
+
+[INFO] CODEX_0376_01: N4 + brain extraction (native space)
+[INFO] CODEX_0376_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0376_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0376_01: native brain volume 1384 mL
+[DONE] CODEX_0376_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0376_01
+
+[INFO] CODEX_0377_01: N4 + brain extraction (native space)
+[INFO] CODEX_0377_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0377_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0377_01: native brain volume 1276 mL
+[DONE] CODEX_0377_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0377_01
+
+[INFO] CODEX_0378_01: N4 + brain extraction (native space)
+[INFO] CODEX_0378_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0378_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0378_01: native brain volume 1343 mL
+[DONE] CODEX_0378_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0378_01
+
+[INFO] CODEX_0379_01: N4 + brain extraction (native space)
+[INFO] CODEX_0379_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0379_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0379_01: native brain volume 1319 mL
+[DONE] CODEX_0379_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0379_01
+
+[INFO] CODEX_0380_01: N4 + brain extraction (native space)
+[INFO] CODEX_0380_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0380_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0380_01: native brain volume 1436 mL
+[DONE] CODEX_0380_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0380_01
+
+[INFO] CODEX_0381_01: N4 + brain extraction (native space)
+[INFO] CODEX_0381_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0381_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0381_01: native brain volume 1529 mL
+[DONE] CODEX_0381_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0381_01
+
+[INFO] CODEX_0382_01: N4 + brain extraction (native space)
+[INFO] CODEX_0382_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0382_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0382_01: native brain volume 1283 mL
+[DONE] CODEX_0382_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0382_01
+
+[INFO] CODEX_0383_01: N4 + brain extraction (native space)
+[INFO] CODEX_0383_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0383_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0383_01: native brain volume 1245 mL
+[DONE] CODEX_0383_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0383_01
+
+[INFO] CODEX_0384_01: N4 + brain extraction (native space)
+[INFO] CODEX_0384_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0384_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0384_01: native brain volume 1204 mL
+[DONE] CODEX_0384_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0384_01
+
+[INFO] CODEX_0385_01: N4 + brain extraction (native space)
+[INFO] CODEX_0385_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0385_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0385_01: native brain volume 1455 mL
+[DONE] CODEX_0385_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0385_01
+
+[INFO] CODEX_0386_01: N4 + brain extraction (native space)
+[INFO] CODEX_0386_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0386_01: skipping MRE->T1 registration (header alignment)
+[QC] CODEX_0386_01: native brain volume 1232 mL
+[DONE] CODEX_0386_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0386_01
+
+[QC] Wrote /lustre/scratch/bakerh/mci_preprocessed2/qc_sagittal.pdf (31 subjects)
+2026-10-09 21:28:39.930160: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:28:39.933481: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 21:28:39.944308: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-09 21:28:39.961725: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-09 21:28:39.967013: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-10-09 21:28:39.980864: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-09 21:28:41.628309: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-10-09 21:28:59.064464: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2343] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b3de05c9120> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b3ddfb7b7f0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[INFO] Found 31 subject folders in /work/cniel/mci_data/
+[INFO] CODEX_0356_01: N4 + brain extraction (native space)
+[INFO] CODEX_0356_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0356_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0356_01: native brain volume 1253 mL
+[DONE] CODEX_0356_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0356_01
+
+[INFO] CODEX_0357_01: N4 + brain extraction (native space)
+[INFO] CODEX_0357_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0357_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0357_01: native brain volume 1284 mL
+[DONE] CODEX_0357_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0357_01
+
+[INFO] CODEX_0358_01: N4 + brain extraction (native space)
+[INFO] CODEX_0358_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0358_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0358_01: native brain volume 1379 mL
+[DONE] CODEX_0358_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0358_01
+
+[INFO] CODEX_0359_01: N4 + brain extraction (native space)
+[INFO] CODEX_0359_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0359_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0359_01: native brain volume 1580 mL
+[DONE] CODEX_0359_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0359_01
+
+[INFO] CODEX_0360_01: N4 + brain extraction (native space)
+[INFO] CODEX_0360_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0360_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0360_01: native brain volume 1425 mL
+[DONE] CODEX_0360_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0360_01
+
+[INFO] CODEX_0361_01: N4 + brain extraction (native space)
+[INFO] CODEX_0361_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0361_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0361_01: native brain volume 1625 mL
+[DONE] CODEX_0361_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0361_01
+
+[INFO] CODEX_0362_01: N4 + brain extraction (native space)
+[INFO] CODEX_0362_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0362_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0362_01: native brain volume 1237 mL
+[DONE] CODEX_0362_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0362_01
+
+[INFO] CODEX_0363_01: N4 + brain extraction (native space)
+[INFO] CODEX_0363_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0363_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0363_01: native brain volume 1250 mL
+[DONE] CODEX_0363_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0363_01
+
+[INFO] CODEX_0364_01: N4 + brain extraction (native space)
+[INFO] CODEX_0364_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0364_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0364_01: native brain volume 1381 mL
+[DONE] CODEX_0364_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0364_01
+
+[INFO] CODEX_0365_01: N4 + brain extraction (native space)
+[INFO] CODEX_0365_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0365_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0365_01: native brain volume 1313 mL
+[DONE] CODEX_0365_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0365_01
+
+[INFO] CODEX_0366_01: N4 + brain extraction (native space)
+[INFO] CODEX_0366_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0366_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0366_01: native brain volume 1230 mL
+[DONE] CODEX_0366_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0366_01
+
+[INFO] CODEX_0367_01: N4 + brain extraction (native space)
+[INFO] CODEX_0367_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0367_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0367_01: native brain volume 1267 mL
+[DONE] CODEX_0367_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0367_01
+
+[INFO] CODEX_0368_01: N4 + brain extraction (native space)
+[INFO] CODEX_0368_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0368_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0368_01: native brain volume 1314 mL
+[DONE] CODEX_0368_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0368_01
+
+[INFO] CODEX_0369_01: N4 + brain extraction (native space)
+[INFO] CODEX_0369_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0369_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0369_01: native brain volume 1342 mL
+[DONE] CODEX_0369_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0369_01
+
+[INFO] CODEX_0370_01: N4 + brain extraction (native space)
+[INFO] CODEX_0370_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0370_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0370_01: native brain volume 1415 mL
+[DONE] CODEX_0370_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0370_01
+
+[INFO] CODEX_0371_01: N4 + brain extraction (native space)
+[INFO] CODEX_0371_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0371_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0371_01: native brain volume 1613 mL
+[DONE] CODEX_0371_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0371_01
+
+[INFO] CODEX_0372_01: N4 + brain extraction (native space)
+[INFO] CODEX_0372_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0372_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0372_01: native brain volume 1269 mL
+[DONE] CODEX_0372_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0372_01
+
+[INFO] CODEX_0373_01: N4 + brain extraction (native space)
+[INFO] CODEX_0373_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0373_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0373_01: native brain volume 1533 mL
+[DONE] CODEX_0373_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0373_01
+
+[INFO] CODEX_0374_01: N4 + brain extraction (native space)
+[INFO] CODEX_0374_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0374_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0374_01: native brain volume 1278 mL
+[DONE] CODEX_0374_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0374_01
+
+[INFO] CODEX_0375_01: N4 + brain extraction (native space)
+[INFO] CODEX_0375_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0375_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0375_01: native brain volume 1469 mL
+[DONE] CODEX_0375_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0375_01
+
+[INFO] CODEX_0376_01: N4 + brain extraction (native space)
+[INFO] CODEX_0376_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0376_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0376_01: native brain volume 1384 mL
+[DONE] CODEX_0376_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0376_01
+
+[INFO] CODEX_0377_01: N4 + brain extraction (native space)
+[INFO] CODEX_0377_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0377_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0377_01: native brain volume 1276 mL
+[DONE] CODEX_0377_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0377_01
+
+[INFO] CODEX_0378_01: N4 + brain extraction (native space)
+[INFO] CODEX_0378_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0378_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0378_01: native brain volume 1343 mL
+[DONE] CODEX_0378_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0378_01
+
+[INFO] CODEX_0379_01: N4 + brain extraction (native space)
+[INFO] CODEX_0379_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0379_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0379_01: native brain volume 1319 mL
+[DONE] CODEX_0379_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0379_01
+
+[INFO] CODEX_0380_01: N4 + brain extraction (native space)
+[INFO] CODEX_0380_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0380_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0380_01: native brain volume 1436 mL
+[DONE] CODEX_0380_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0380_01
+
+[INFO] CODEX_0381_01: N4 + brain extraction (native space)
+[INFO] CODEX_0381_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0381_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0381_01: native brain volume 1529 mL
+[DONE] CODEX_0381_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0381_01
+
+[INFO] CODEX_0382_01: N4 + brain extraction (native space)
+[INFO] CODEX_0382_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0382_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0382_01: native brain volume 1283 mL
+[DONE] CODEX_0382_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0382_01
+
+[INFO] CODEX_0383_01: N4 + brain extraction (native space)
+[INFO] CODEX_0383_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0383_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0383_01: native brain volume 1245 mL
+[DONE] CODEX_0383_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0383_01
+
+[INFO] CODEX_0384_01: N4 + brain extraction (native space)
+[INFO] CODEX_0384_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0384_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0384_01: native brain volume 1204 mL
+[DONE] CODEX_0384_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0384_01
+
+[INFO] CODEX_0385_01: N4 + brain extraction (native space)
+[INFO] CODEX_0385_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0385_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0385_01: native brain volume 1455 mL
+[DONE] CODEX_0385_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0385_01
+
+[INFO] CODEX_0386_01: N4 + brain extraction (native space)
+[INFO] CODEX_0386_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0386_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0386_01: native brain volume 1232 mL
+[DONE] CODEX_0386_01: outputs in /lustre/scratch/bakerh/mci_preprocessed2/CODEX_0386_01
+
+[QC] Wrote /lustre/scratch/bakerh/mci_preprocessed2/qc_sagittal.pdf (31 subjects)

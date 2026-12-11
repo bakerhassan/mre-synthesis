@@ -1,0 +1,25 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: brats
+  - model: cfm
+  - callbacks: default
+  - logger: wandb # set logger here or use command line (e.g. `python train.py logger=tensorboard`)
+  - trainer: default
+  - paths: default
+  - extras: default
+  - hydra: default
+  - experiment: cfm
+
+task_name: "eval"
+
+tags: ["dev"]
+# passing checkpoint path is necessary for evaluation
+ckpt_path: /work/cniel/mre_synthesis2/checkpoints_complete_data/
+#choose the best or last checkpoint
+ckpt_type: last
+seed: 1111
+
+start_fold: 0
+num_folds: 5

@@ -1,0 +1,13 @@
+_target_: src.data.mre.MRE3DDataModule
+
+data_dir: /lustre/scratch/bakerh/mre_preprocessed
+rescale_factor: 1
+dry_run: False
+modalities: ["t1", "mu", "dr"]
+cropping_dims: [200, 200, 144]
+num_folds: ${num_folds}
+fold_idx: 0
+batch_size: 4
+num_workers: 4
+cache_rate: 1.0
+seed: ${seed}

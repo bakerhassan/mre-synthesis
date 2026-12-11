@@ -1,0 +1,10 @@
+checkpoints_complete_data/
+logs/
+mci_eval_out/
+mre_eval_plots/
+
+# Standard Python ignores
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/

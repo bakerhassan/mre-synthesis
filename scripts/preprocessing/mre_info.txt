@@ -1,0 +1,3058 @@
+2026-10-09 22:05:51.862668: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-10-09 22:05:51.864296: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 22:05:51.867806: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-10-09 22:05:51.880268: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-09 22:05:51.900231: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-09 22:05:51.906265: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-10-09 22:05:51.922104: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-09 22:05:54.781797: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-10-09 22:06:25.593466: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:266] failed call to cuInit: CUDA_ERROR_UNKNOWN: unknown error
+2026-10-09 22:06:25.593723: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:135] retrieving CUDA diagnostic information for host: r03g04.localdomain.hpc.udel.edu
+2026-10-09 22:06:25.593752: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:142] hostname: r03g04.localdomain.hpc.udel.edu
+2026-10-09 22:06:25.593992: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:166] libcuda reported version is: 550.54.15
+2026-10-09 22:06:25.594078: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:170] kernel reported version is: 550.54.15
+2026-10-09 22:06:25.594100: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:249] kernel version seems to match DSO: 550.54.15
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b9faaed9120> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x2b9fab7737f0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[INFO] Found 506 subject folders in /work/cniel/mre_data/CODEX_Subset
+[INFO] CODEX_0024_01: N4 + brain extraction (native space)
+[INFO] CODEX_0024_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0024_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0024_01: native brain volume 1694 mL
+[DONE] CODEX_0024_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0024_01
+
+[INFO] CODEX_0025_01: N4 + brain extraction (native space)
+[INFO] CODEX_0025_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0025_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0025_01: native brain volume 1455 mL
+[DONE] CODEX_0025_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0025_01
+
+[INFO] CODEX_0026_01: N4 + brain extraction (native space)
+[INFO] CODEX_0026_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0026_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0026_01: native brain volume 1436 mL
+[DONE] CODEX_0026_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0026_01
+
+[INFO] CODEX_0027_01: N4 + brain extraction (native space)
+[INFO] CODEX_0027_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0027_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0027_01: native brain volume 1458 mL
+[DONE] CODEX_0027_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0027_01
+
+[INFO] CODEX_0028_01: N4 + brain extraction (native space)
+[INFO] CODEX_0028_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0028_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0028_01: native brain volume 1138 mL
+[DONE] CODEX_0028_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0028_01
+
+[INFO] CODEX_0029_01: N4 + brain extraction (native space)
+[INFO] CODEX_0029_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0029_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0029_01: native brain volume 1509 mL
+[DONE] CODEX_0029_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0029_01
+
+[INFO] CODEX_0030_01: N4 + brain extraction (native space)
+[INFO] CODEX_0030_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0030_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0030_01: native brain volume 1493 mL
+[DONE] CODEX_0030_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0030_01
+
+[INFO] CODEX_0031_01: N4 + brain extraction (native space)
+[INFO] CODEX_0031_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0031_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0031_01: native brain volume 1289 mL
+[DONE] CODEX_0031_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0031_01
+
+[INFO] CODEX_0032_01: N4 + brain extraction (native space)
+[INFO] CODEX_0032_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0032_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0032_01: native brain volume 1396 mL
+[DONE] CODEX_0032_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0032_01
+
+[INFO] CODEX_0033_01: N4 + brain extraction (native space)
+[INFO] CODEX_0033_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0033_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0033_01: native brain volume 1472 mL
+[DONE] CODEX_0033_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0033_01
+
+[INFO] CODEX_0034_01: N4 + brain extraction (native space)
+[INFO] CODEX_0034_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0034_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0034_01: native brain volume 1804 mL
+[DONE] CODEX_0034_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0034_01
+
+[INFO] CODEX_0035_01: N4 + brain extraction (native space)
+[INFO] CODEX_0035_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0035_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0035_01: native brain volume 1471 mL
+[DONE] CODEX_0035_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0035_01
+
+[INFO] CODEX_0036_01: N4 + brain extraction (native space)
+[INFO] CODEX_0036_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0036_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0036_01: native brain volume 1433 mL
+[DONE] CODEX_0036_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0036_01
+
+[INFO] CODEX_0037_01: N4 + brain extraction (native space)
+[INFO] CODEX_0037_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0037_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0037_01: native brain volume 1433 mL
+[DONE] CODEX_0037_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0037_01
+
+[INFO] CODEX_0038_01: N4 + brain extraction (native space)
+[INFO] CODEX_0038_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0038_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0038_01: native brain volume 1619 mL
+[DONE] CODEX_0038_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0038_01
+
+[INFO] CODEX_0039_01: N4 + brain extraction (native space)
+[INFO] CODEX_0039_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0039_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0039_01: native brain volume 1471 mL
+[DONE] CODEX_0039_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0039_01
+
+[INFO] CODEX_0040_01: N4 + brain extraction (native space)
+[INFO] CODEX_0040_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0040_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0040_01: native brain volume 1212 mL
+[DONE] CODEX_0040_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0040_01
+
+[INFO] CODEX_0041_01: N4 + brain extraction (native space)
+[INFO] CODEX_0041_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0041_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0041_01: native brain volume 1479 mL
+[DONE] CODEX_0041_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0041_01
+
+[INFO] CODEX_0042_01: N4 + brain extraction (native space)
+[INFO] CODEX_0042_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0042_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0042_01: native brain volume 1438 mL
+[DONE] CODEX_0042_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0042_01
+
+[INFO] CODEX_0043_01: N4 + brain extraction (native space)
+[INFO] CODEX_0043_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0043_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0043_01: native brain volume 1423 mL
+[DONE] CODEX_0043_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0043_01
+
+[INFO] CODEX_0044_01: N4 + brain extraction (native space)
+[INFO] CODEX_0044_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0044_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0044_01: native brain volume 1444 mL
+[DONE] CODEX_0044_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0044_01
+
+[INFO] CODEX_0045_01: N4 + brain extraction (native space)
+[INFO] CODEX_0045_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0045_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0045_01: native brain volume 1397 mL
+[DONE] CODEX_0045_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0045_01
+
+[INFO] CODEX_0046_01: N4 + brain extraction (native space)
+[INFO] CODEX_0046_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0046_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0046_01: native brain volume 1131 mL
+[DONE] CODEX_0046_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0046_01
+
+[INFO] CODEX_0047_01: N4 + brain extraction (native space)
+[INFO] CODEX_0047_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0047_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0047_01: native brain volume 1462 mL
+[DONE] CODEX_0047_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0047_01
+
+[INFO] CODEX_0048_01: N4 + brain extraction (native space)
+[INFO] CODEX_0048_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0048_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0048_01: native brain volume 1643 mL
+[DONE] CODEX_0048_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0048_01
+
+[INFO] CODEX_0049_01: N4 + brain extraction (native space)
+[INFO] CODEX_0049_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0049_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0049_01: native brain volume 1681 mL
+[DONE] CODEX_0049_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0049_01
+
+[INFO] CODEX_0050_01: N4 + brain extraction (native space)
+[INFO] CODEX_0050_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0050_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0050_01: native brain volume 1441 mL
+[DONE] CODEX_0050_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0050_01
+
+[INFO] CODEX_0051_01: N4 + brain extraction (native space)
+[INFO] CODEX_0051_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0051_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0051_01: native brain volume 1489 mL
+[DONE] CODEX_0051_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0051_01
+
+[INFO] CODEX_0052_01: N4 + brain extraction (native space)
+[INFO] CODEX_0052_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0052_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0052_01: native brain volume 1436 mL
+[DONE] CODEX_0052_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0052_01
+
+[INFO] CODEX_0053_01: N4 + brain extraction (native space)
+[INFO] CODEX_0053_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0053_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0053_01: native brain volume 1236 mL
+[DONE] CODEX_0053_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0053_01
+
+[INFO] CODEX_0054_01: N4 + brain extraction (native space)
+[INFO] CODEX_0054_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0054_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0054_01: native brain volume 1674 mL
+[DONE] CODEX_0054_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0054_01
+
+[INFO] CODEX_0055_01: N4 + brain extraction (native space)
+[INFO] CODEX_0055_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0055_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0055_01: native brain volume 1518 mL
+[DONE] CODEX_0055_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0055_01
+
+[INFO] CODEX_0056_01: N4 + brain extraction (native space)
+[INFO] CODEX_0056_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0056_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0056_01: native brain volume 1302 mL
+[DONE] CODEX_0056_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0056_01
+
+[INFO] CODEX_0057_01: N4 + brain extraction (native space)
+[INFO] CODEX_0057_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0057_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0057_01: native brain volume 1234 mL
+[DONE] CODEX_0057_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0057_01
+
+[INFO] CODEX_0058_01: N4 + brain extraction (native space)
+[INFO] CODEX_0058_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0058_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0058_01: native brain volume 1386 mL
+[DONE] CODEX_0058_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0058_01
+
+[INFO] CODEX_0059_01: N4 + brain extraction (native space)
+[INFO] CODEX_0059_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0059_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0059_01: native brain volume 1378 mL
+[DONE] CODEX_0059_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0059_01
+
+[INFO] CODEX_0060_01: N4 + brain extraction (native space)
+[INFO] CODEX_0060_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0060_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0060_01: native brain volume 1379 mL
+[DONE] CODEX_0060_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0060_01
+
+[INFO] CODEX_0061_01: N4 + brain extraction (native space)
+[INFO] CODEX_0061_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0061_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0061_01: native brain volume 1306 mL
+[DONE] CODEX_0061_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0061_01
+
+[INFO] CODEX_0062_01: N4 + brain extraction (native space)
+[INFO] CODEX_0062_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0062_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0062_01: native brain volume 1244 mL
+[DONE] CODEX_0062_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0062_01
+
+[INFO] CODEX_0063_01: N4 + brain extraction (native space)
+[INFO] CODEX_0063_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0063_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0063_01: native brain volume 1446 mL
+[DONE] CODEX_0063_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0063_01
+
+[INFO] CODEX_0064_01: N4 + brain extraction (native space)
+[INFO] CODEX_0064_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0064_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0064_01: native brain volume 1482 mL
+[DONE] CODEX_0064_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0064_01
+
+[INFO] CODEX_0065_01: N4 + brain extraction (native space)
+[INFO] CODEX_0065_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0065_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0065_01: native brain volume 1426 mL
+[DONE] CODEX_0065_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0065_01
+
+[INFO] CODEX_0066_01: N4 + brain extraction (native space)
+[INFO] CODEX_0066_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0066_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0066_01: native brain volume 1559 mL
+[DONE] CODEX_0066_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0066_01
+
+[INFO] CODEX_0067_01: N4 + brain extraction (native space)
+[INFO] CODEX_0067_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0067_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0067_01: native brain volume 1409 mL
+[DONE] CODEX_0067_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0067_01
+
+[INFO] CODEX_0068_01: N4 + brain extraction (native space)
+[INFO] CODEX_0068_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0068_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0068_01: native brain volume 1305 mL
+[DONE] CODEX_0068_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0068_01
+
+[INFO] CODEX_0069_01: N4 + brain extraction (native space)
+[INFO] CODEX_0069_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0069_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0069_01: native brain volume 1148 mL
+[DONE] CODEX_0069_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0069_01
+
+[INFO] CODEX_0070_01: N4 + brain extraction (native space)
+[INFO] CODEX_0070_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0070_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0070_01: native brain volume 1536 mL
+[DONE] CODEX_0070_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0070_01
+
+[INFO] CODEX_0071_01: N4 + brain extraction (native space)
+[INFO] CODEX_0071_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0071_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0071_01: native brain volume 1354 mL
+[DONE] CODEX_0071_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0071_01
+
+[INFO] CODEX_0072_01: N4 + brain extraction (native space)
+[INFO] CODEX_0072_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0072_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0072_01: native brain volume 1535 mL
+[DONE] CODEX_0072_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0072_01
+
+[INFO] CODEX_0073_01: N4 + brain extraction (native space)
+[INFO] CODEX_0073_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0073_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0073_01: native brain volume 1530 mL
+[DONE] CODEX_0073_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0073_01
+
+[INFO] CODEX_0074_01: N4 + brain extraction (native space)
+[INFO] CODEX_0074_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0074_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0074_01: native brain volume 1522 mL
+[DONE] CODEX_0074_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0074_01
+
+[INFO] CODEX_0075_01: N4 + brain extraction (native space)
+[INFO] CODEX_0075_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0075_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0075_01: native brain volume 1651 mL
+[DONE] CODEX_0075_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0075_01
+
+[INFO] CODEX_0076_01: N4 + brain extraction (native space)
+[INFO] CODEX_0076_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0076_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0076_01: native brain volume 1231 mL
+[DONE] CODEX_0076_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0076_01
+
+[INFO] CODEX_0077_01: N4 + brain extraction (native space)
+[INFO] CODEX_0077_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0077_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0077_01: native brain volume 1281 mL
+[DONE] CODEX_0077_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0077_01
+
+[INFO] CODEX_0078_01: N4 + brain extraction (native space)
+[INFO] CODEX_0078_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0078_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0078_01: native brain volume 1383 mL
+[DONE] CODEX_0078_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0078_01
+
+[INFO] CODEX_0079_01: N4 + brain extraction (native space)
+[INFO] CODEX_0079_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0079_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0079_01: native brain volume 1418 mL
+[DONE] CODEX_0079_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0079_01
+
+[INFO] CODEX_0080_01: N4 + brain extraction (native space)
+[INFO] CODEX_0080_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0080_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0080_01: native brain volume 1580 mL
+[DONE] CODEX_0080_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0080_01
+
+[INFO] CODEX_0081_01: N4 + brain extraction (native space)
+[INFO] CODEX_0081_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0081_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0081_01: native brain volume 1487 mL
+[DONE] CODEX_0081_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0081_01
+
+[INFO] CODEX_0082_01: N4 + brain extraction (native space)
+[INFO] CODEX_0082_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0082_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0082_01: native brain volume 1357 mL
+[DONE] CODEX_0082_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0082_01
+
+[INFO] CODEX_0083_01: N4 + brain extraction (native space)
+[INFO] CODEX_0083_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0083_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0083_01: native brain volume 1628 mL
+[DONE] CODEX_0083_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0083_01
+
+[INFO] CODEX_0084_01: N4 + brain extraction (native space)
+[INFO] CODEX_0084_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0084_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0084_01: native brain volume 1571 mL
+[DONE] CODEX_0084_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0084_01
+
+[INFO] CODEX_0085_01: N4 + brain extraction (native space)
+[INFO] CODEX_0085_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0085_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0085_01: native brain volume 1434 mL
+[DONE] CODEX_0085_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0085_01
+
+[INFO] CODEX_0086_01: N4 + brain extraction (native space)
+[INFO] CODEX_0086_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0086_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0086_01: native brain volume 1381 mL
+[DONE] CODEX_0086_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0086_01
+
+[INFO] CODEX_0087_01: N4 + brain extraction (native space)
+[INFO] CODEX_0087_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0087_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0087_01: native brain volume 1300 mL
+[DONE] CODEX_0087_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0087_01
+
+[INFO] CODEX_0088_01: N4 + brain extraction (native space)
+[INFO] CODEX_0088_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0088_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0088_01: native brain volume 1196 mL
+[DONE] CODEX_0088_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0088_01
+
+[INFO] CODEX_0089_01: N4 + brain extraction (native space)
+[INFO] CODEX_0089_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0089_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0089_01: native brain volume 1481 mL
+[DONE] CODEX_0089_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0089_01
+
+[INFO] CODEX_0090_01: N4 + brain extraction (native space)
+[INFO] CODEX_0090_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0090_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0090_01: native brain volume 1716 mL
+[DONE] CODEX_0090_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0090_01
+
+[INFO] CODEX_0091_01: N4 + brain extraction (native space)
+[INFO] CODEX_0091_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0091_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0091_01: native brain volume 1559 mL
+[DONE] CODEX_0091_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0091_01
+
+[INFO] CODEX_0092_01: N4 + brain extraction (native space)
+[INFO] CODEX_0092_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0092_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0092_01: native brain volume 1504 mL
+[DONE] CODEX_0092_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0092_01
+
+[INFO] CODEX_0093_01: N4 + brain extraction (native space)
+[INFO] CODEX_0093_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0093_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0093_01: native brain volume 1408 mL
+[DONE] CODEX_0093_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0093_01
+
+[INFO] CODEX_0094_01: N4 + brain extraction (native space)
+[INFO] CODEX_0094_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0094_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0094_01: native brain volume 1354 mL
+[DONE] CODEX_0094_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0094_01
+
+[INFO] CODEX_0095_01: N4 + brain extraction (native space)
+[INFO] CODEX_0095_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0095_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0095_01: native brain volume 1520 mL
+[DONE] CODEX_0095_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0095_01
+
+[INFO] CODEX_0096_01: N4 + brain extraction (native space)
+[INFO] CODEX_0096_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0096_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0096_01: native brain volume 1533 mL
+[DONE] CODEX_0096_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0096_01
+
+[INFO] CODEX_0097_01: N4 + brain extraction (native space)
+[INFO] CODEX_0097_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0097_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0097_01: native brain volume 1290 mL
+[DONE] CODEX_0097_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0097_01
+
+[INFO] CODEX_0098_01: N4 + brain extraction (native space)
+[INFO] CODEX_0098_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0098_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0098_01: native brain volume 1450 mL
+[DONE] CODEX_0098_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0098_01
+
+[INFO] CODEX_0099_01: N4 + brain extraction (native space)
+[INFO] CODEX_0099_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0099_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0099_01: native brain volume 1487 mL
+[DONE] CODEX_0099_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0099_01
+
+[INFO] CODEX_0100_01: N4 + brain extraction (native space)
+[INFO] CODEX_0100_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0100_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0100_01: native brain volume 1358 mL
+[DONE] CODEX_0100_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0100_01
+
+[INFO] CODEX_0101_01: N4 + brain extraction (native space)
+[INFO] CODEX_0101_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0101_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0101_01: native brain volume 1549 mL
+[DONE] CODEX_0101_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0101_01
+
+[INFO] CODEX_0102_01: N4 + brain extraction (native space)
+[INFO] CODEX_0102_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0102_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0102_01: native brain volume 1612 mL
+[DONE] CODEX_0102_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0102_01
+
+[INFO] CODEX_0103_01: N4 + brain extraction (native space)
+[INFO] CODEX_0103_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0103_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0103_01: native brain volume 1544 mL
+[DONE] CODEX_0103_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0103_01
+
+[INFO] CODEX_0104_01: N4 + brain extraction (native space)
+[INFO] CODEX_0104_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0104_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0104_01: native brain volume 1613 mL
+[DONE] CODEX_0104_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0104_01
+
+[INFO] CODEX_0105_01: N4 + brain extraction (native space)
+[INFO] CODEX_0105_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0105_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0105_01: native brain volume 1592 mL
+[DONE] CODEX_0105_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0105_01
+
+[INFO] CODEX_0106_01: N4 + brain extraction (native space)
+[INFO] CODEX_0106_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0106_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0106_01: native brain volume 1590 mL
+[DONE] CODEX_0106_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0106_01
+
+[INFO] CODEX_0107_01: N4 + brain extraction (native space)
+[INFO] CODEX_0107_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0107_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0107_01: native brain volume 1697 mL
+[DONE] CODEX_0107_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0107_01
+
+[INFO] CODEX_0108_01: N4 + brain extraction (native space)
+[INFO] CODEX_0108_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0108_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0108_01: native brain volume 1726 mL
+[DONE] CODEX_0108_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0108_01
+
+[INFO] CODEX_0109_01: N4 + brain extraction (native space)
+[INFO] CODEX_0109_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0109_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0109_01: native brain volume 1527 mL
+[DONE] CODEX_0109_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0109_01
+
+[INFO] CODEX_0110_01: N4 + brain extraction (native space)
+[INFO] CODEX_0110_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0110_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0110_01: native brain volume 1466 mL
+[DONE] CODEX_0110_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0110_01
+
+[INFO] CODEX_0111_01: N4 + brain extraction (native space)
+[INFO] CODEX_0111_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0111_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0111_01: native brain volume 1648 mL
+[DONE] CODEX_0111_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0111_01
+
+[INFO] CODEX_0112_01: N4 + brain extraction (native space)
+[INFO] CODEX_0112_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0112_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0112_01: native brain volume 1743 mL
+[DONE] CODEX_0112_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0112_01
+
+[INFO] CODEX_0113_01: N4 + brain extraction (native space)
+[INFO] CODEX_0113_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0113_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0113_01: native brain volume 1783 mL
+[DONE] CODEX_0113_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0113_01
+
+[INFO] CODEX_0114_01: N4 + brain extraction (native space)
+[INFO] CODEX_0114_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0114_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0114_01: native brain volume 1492 mL
+[DONE] CODEX_0114_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0114_01
+
+[INFO] CODEX_0115_01: N4 + brain extraction (native space)
+[INFO] CODEX_0115_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0115_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0115_01: native brain volume 1706 mL
+[DONE] CODEX_0115_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0115_01
+
+[INFO] CODEX_0116_01: N4 + brain extraction (native space)
+[INFO] CODEX_0116_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0116_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0116_01: native brain volume 1460 mL
+[DONE] CODEX_0116_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0116_01
+
+[INFO] CODEX_0117_01: N4 + brain extraction (native space)
+[INFO] CODEX_0117_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0117_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0117_01: native brain volume 1660 mL
+[DONE] CODEX_0117_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0117_01
+
+[INFO] CODEX_0118_01: N4 + brain extraction (native space)
+[INFO] CODEX_0118_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0118_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0118_01: native brain volume 1462 mL
+[DONE] CODEX_0118_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0118_01
+
+[INFO] CODEX_0119_01: N4 + brain extraction (native space)
+[INFO] CODEX_0119_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0119_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0119_01: native brain volume 1507 mL
+[DONE] CODEX_0119_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0119_01
+
+[INFO] CODEX_0120_01: N4 + brain extraction (native space)
+[INFO] CODEX_0120_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0120_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0120_01: native brain volume 1434 mL
+[DONE] CODEX_0120_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0120_01
+
+[INFO] CODEX_0121_01: N4 + brain extraction (native space)
+[INFO] CODEX_0121_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0121_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0121_01: native brain volume 1519 mL
+[DONE] CODEX_0121_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0121_01
+
+[INFO] CODEX_0122_01: N4 + brain extraction (native space)
+[INFO] CODEX_0122_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0122_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0122_01: native brain volume 1609 mL
+[DONE] CODEX_0122_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0122_01
+
+[INFO] CODEX_0123_01: N4 + brain extraction (native space)
+[INFO] CODEX_0123_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0123_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0123_01: native brain volume 1415 mL
+[DONE] CODEX_0123_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0123_01
+
+[INFO] CODEX_0124_01: N4 + brain extraction (native space)
+[INFO] CODEX_0124_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0124_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0124_01: native brain volume 1583 mL
+[DONE] CODEX_0124_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0124_01
+
+[INFO] CODEX_0125_01: N4 + brain extraction (native space)
+[INFO] CODEX_0125_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0125_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0125_01: native brain volume 1592 mL
+[DONE] CODEX_0125_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0125_01
+
+[INFO] CODEX_0126_01: N4 + brain extraction (native space)
+[INFO] CODEX_0126_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0126_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0126_01: native brain volume 1479 mL
+[DONE] CODEX_0126_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0126_01
+
+[INFO] CODEX_0127_01: N4 + brain extraction (native space)
+[INFO] CODEX_0127_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0127_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0127_01: native brain volume 1365 mL
+[DONE] CODEX_0127_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0127_01
+
+[INFO] CODEX_0128_01: N4 + brain extraction (native space)
+[INFO] CODEX_0128_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0128_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0128_01: native brain volume 1655 mL
+[DONE] CODEX_0128_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0128_01
+
+[INFO] CODEX_0129_01: N4 + brain extraction (native space)
+[INFO] CODEX_0129_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0129_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0129_01: native brain volume 1376 mL
+[DONE] CODEX_0129_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0129_01
+
+[INFO] CODEX_0130_01: N4 + brain extraction (native space)
+[INFO] CODEX_0130_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0130_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0130_01: native brain volume 1521 mL
+[DONE] CODEX_0130_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0130_01
+
+[INFO] CODEX_0131_01: N4 + brain extraction (native space)
+[INFO] CODEX_0131_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0131_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0131_01: native brain volume 1434 mL
+[DONE] CODEX_0131_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0131_01
+
+[INFO] CODEX_0132_01: N4 + brain extraction (native space)
+[INFO] CODEX_0132_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0132_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0132_01: native brain volume 1693 mL
+[DONE] CODEX_0132_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0132_01
+
+[INFO] CODEX_0133_01: N4 + brain extraction (native space)
+[INFO] CODEX_0133_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0133_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0133_01: native brain volume 1523 mL
+[DONE] CODEX_0133_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0133_01
+
+[INFO] CODEX_0134_01: N4 + brain extraction (native space)
+[INFO] CODEX_0134_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0134_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0134_01: native brain volume 1556 mL
+[DONE] CODEX_0134_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0134_01
+
+[INFO] CODEX_0135_01: N4 + brain extraction (native space)
+[INFO] CODEX_0135_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0135_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0135_01: native brain volume 1655 mL
+[DONE] CODEX_0135_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0135_01
+
+[INFO] CODEX_0136_01: N4 + brain extraction (native space)
+[INFO] CODEX_0136_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0136_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0136_01: native brain volume 1557 mL
+[DONE] CODEX_0136_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0136_01
+
+[INFO] CODEX_0137_01: N4 + brain extraction (native space)
+[INFO] CODEX_0137_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0137_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0137_01: native brain volume 1540 mL
+[DONE] CODEX_0137_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0137_01
+
+[INFO] CODEX_0138_01: N4 + brain extraction (native space)
+[INFO] CODEX_0138_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0138_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0138_01: native brain volume 1399 mL
+[DONE] CODEX_0138_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0138_01
+
+[INFO] CODEX_0139_01: N4 + brain extraction (native space)
+[INFO] CODEX_0139_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0139_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0139_01: native brain volume 1529 mL
+[DONE] CODEX_0139_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0139_01
+
+[INFO] CODEX_0140_01: N4 + brain extraction (native space)
+[INFO] CODEX_0140_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0140_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0140_01: native brain volume 1611 mL
+[DONE] CODEX_0140_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0140_01
+
+[INFO] CODEX_0141_01: N4 + brain extraction (native space)
+[INFO] CODEX_0141_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0141_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0141_01: native brain volume 1436 mL
+[DONE] CODEX_0141_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0141_01
+
+[INFO] CODEX_0142_01: N4 + brain extraction (native space)
+[INFO] CODEX_0142_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0142_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0142_01: native brain volume 1514 mL
+[DONE] CODEX_0142_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0142_01
+
+[INFO] CODEX_0143_01: N4 + brain extraction (native space)
+[INFO] CODEX_0143_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0143_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0143_01: native brain volume 1570 mL
+[DONE] CODEX_0143_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0143_01
+
+[INFO] CODEX_0144_01: N4 + brain extraction (native space)
+[INFO] CODEX_0144_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0144_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0144_01: native brain volume 1489 mL
+[DONE] CODEX_0144_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0144_01
+
+[INFO] CODEX_0145_01: N4 + brain extraction (native space)
+[INFO] CODEX_0145_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0145_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0145_01: native brain volume 1286 mL
+[DONE] CODEX_0145_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0145_01
+
+[INFO] CODEX_0146_01: N4 + brain extraction (native space)
+[INFO] CODEX_0146_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0146_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0146_01: native brain volume 1669 mL
+[DONE] CODEX_0146_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0146_01
+
+[INFO] CODEX_0147_01: N4 + brain extraction (native space)
+[INFO] CODEX_0147_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0147_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0147_01: native brain volume 1529 mL
+[DONE] CODEX_0147_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0147_01
+
+[INFO] CODEX_0148_01: N4 + brain extraction (native space)
+[INFO] CODEX_0148_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0148_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0148_01: native brain volume 1698 mL
+[DONE] CODEX_0148_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0148_01
+
+[INFO] CODEX_0149_01: N4 + brain extraction (native space)
+[INFO] CODEX_0149_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0149_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0149_01: native brain volume 1650 mL
+[DONE] CODEX_0149_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0149_01
+
+[INFO] CODEX_0150_01: N4 + brain extraction (native space)
+[INFO] CODEX_0150_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0150_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0150_01: native brain volume 1613 mL
+[DONE] CODEX_0150_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0150_01
+
+[INFO] CODEX_0151_01: N4 + brain extraction (native space)
+[INFO] CODEX_0151_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0151_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0151_01: native brain volume 1499 mL
+[DONE] CODEX_0151_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0151_01
+
+[INFO] CODEX_0152_01: N4 + brain extraction (native space)
+[INFO] CODEX_0152_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0152_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0152_01: native brain volume 1507 mL
+[DONE] CODEX_0152_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0152_01
+
+[INFO] CODEX_0153_01: N4 + brain extraction (native space)
+[INFO] CODEX_0153_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0153_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0153_01: native brain volume 1429 mL
+[DONE] CODEX_0153_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0153_01
+
+[INFO] CODEX_0154_01: N4 + brain extraction (native space)
+[INFO] CODEX_0154_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0154_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0154_01: native brain volume 1453 mL
+[DONE] CODEX_0154_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0154_01
+
+[INFO] CODEX_0155_01: N4 + brain extraction (native space)
+[INFO] CODEX_0155_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0155_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0155_01: native brain volume 1624 mL
+[DONE] CODEX_0155_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0155_01
+
+[INFO] CODEX_0156_01: N4 + brain extraction (native space)
+[INFO] CODEX_0156_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0156_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0156_01: native brain volume 1570 mL
+[DONE] CODEX_0156_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0156_01
+
+[INFO] CODEX_0157_01: N4 + brain extraction (native space)
+[INFO] CODEX_0157_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0157_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0157_01: native brain volume 1628 mL
+[DONE] CODEX_0157_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0157_01
+
+[INFO] CODEX_0158_01: N4 + brain extraction (native space)
+[INFO] CODEX_0158_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0158_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0158_01: native brain volume 1687 mL
+[DONE] CODEX_0158_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0158_01
+
+[INFO] CODEX_0159_01: N4 + brain extraction (native space)
+[INFO] CODEX_0159_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0159_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0159_01: native brain volume 1494 mL
+[DONE] CODEX_0159_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0159_01
+
+[INFO] CODEX_0160_01: N4 + brain extraction (native space)
+[INFO] CODEX_0160_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0160_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0160_01: native brain volume 1453 mL
+[DONE] CODEX_0160_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0160_01
+
+[INFO] CODEX_0161_01: N4 + brain extraction (native space)
+[INFO] CODEX_0161_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0161_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0161_01: native brain volume 1657 mL
+[DONE] CODEX_0161_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0161_01
+
+[INFO] CODEX_0162_01: N4 + brain extraction (native space)
+[INFO] CODEX_0162_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0162_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0162_01: native brain volume 1665 mL
+[DONE] CODEX_0162_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0162_01
+
+[INFO] CODEX_0163_01: N4 + brain extraction (native space)
+[INFO] CODEX_0163_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0163_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0163_01: native brain volume 1530 mL
+[DONE] CODEX_0163_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0163_01
+
+[INFO] CODEX_0164_01: N4 + brain extraction (native space)
+[INFO] CODEX_0164_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0164_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0164_01: native brain volume 1426 mL
+[DONE] CODEX_0164_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0164_01
+
+[INFO] CODEX_0165_01: N4 + brain extraction (native space)
+[INFO] CODEX_0165_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0165_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0165_01: native brain volume 1411 mL
+[DONE] CODEX_0165_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0165_01
+
+[INFO] CODEX_0166_01: N4 + brain extraction (native space)
+[INFO] CODEX_0166_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0166_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0166_01: native brain volume 1346 mL
+[DONE] CODEX_0166_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0166_01
+
+[INFO] CODEX_0167_01: N4 + brain extraction (native space)
+[INFO] CODEX_0167_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0167_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0167_01: native brain volume 1680 mL
+[DONE] CODEX_0167_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0167_01
+
+[INFO] CODEX_0168_01: N4 + brain extraction (native space)
+[INFO] CODEX_0168_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0168_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0168_01: native brain volume 1393 mL
+[DONE] CODEX_0168_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0168_01
+
+[INFO] CODEX_0169_01: N4 + brain extraction (native space)
+[INFO] CODEX_0169_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0169_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0169_01: native brain volume 1433 mL
+[DONE] CODEX_0169_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0169_01
+
+[INFO] CODEX_0170_01: N4 + brain extraction (native space)
+[INFO] CODEX_0170_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0170_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0170_01: native brain volume 1385 mL
+[DONE] CODEX_0170_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0170_01
+
+[INFO] CODEX_0171_01: N4 + brain extraction (native space)
+[INFO] CODEX_0171_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0171_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0171_01: native brain volume 1595 mL
+[DONE] CODEX_0171_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0171_01
+
+[INFO] CODEX_0172_01: N4 + brain extraction (native space)
+[INFO] CODEX_0172_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0172_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0172_01: native brain volume 1664 mL
+[DONE] CODEX_0172_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0172_01
+
+[INFO] CODEX_0173_01: N4 + brain extraction (native space)
+[INFO] CODEX_0173_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0173_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0173_01: native brain volume 1598 mL
+[DONE] CODEX_0173_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0173_01
+
+[INFO] CODEX_0174_01: N4 + brain extraction (native space)
+[INFO] CODEX_0174_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0174_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0174_01: native brain volume 1581 mL
+[DONE] CODEX_0174_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0174_01
+
+[INFO] CODEX_0175_01: N4 + brain extraction (native space)
+[INFO] CODEX_0175_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0175_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0175_01: native brain volume 1543 mL
+[DONE] CODEX_0175_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0175_01
+
+[INFO] CODEX_0176_01: N4 + brain extraction (native space)
+[INFO] CODEX_0176_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0176_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0176_01: native brain volume 1524 mL
+[DONE] CODEX_0176_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0176_01
+
+[INFO] CODEX_0177_01: N4 + brain extraction (native space)
+[INFO] CODEX_0177_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0177_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0177_01: native brain volume 1745 mL
+[DONE] CODEX_0177_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0177_01
+
+[INFO] CODEX_0178_01: N4 + brain extraction (native space)
+[INFO] CODEX_0178_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0178_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0178_01: native brain volume 1597 mL
+[DONE] CODEX_0178_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0178_01
+
+[INFO] CODEX_0179_01: N4 + brain extraction (native space)
+[INFO] CODEX_0179_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0179_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0179_01: native brain volume 1518 mL
+[DONE] CODEX_0179_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0179_01
+
+[INFO] CODEX_0180_01: N4 + brain extraction (native space)
+[INFO] CODEX_0180_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0180_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0180_01: native brain volume 1654 mL
+[DONE] CODEX_0180_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0180_01
+
+[INFO] CODEX_0181_01: N4 + brain extraction (native space)
+[INFO] CODEX_0181_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0181_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0181_01: native brain volume 1497 mL
+[DONE] CODEX_0181_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0181_01
+
+[INFO] CODEX_0182_01: N4 + brain extraction (native space)
+[INFO] CODEX_0182_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0182_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0182_01: native brain volume 1520 mL
+[DONE] CODEX_0182_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0182_01
+
+[INFO] CODEX_0183_01: N4 + brain extraction (native space)
+[INFO] CODEX_0183_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0183_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0183_01: native brain volume 1442 mL
+[DONE] CODEX_0183_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0183_01
+
+[INFO] CODEX_0184_01: N4 + brain extraction (native space)
+[INFO] CODEX_0184_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0184_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0184_01: native brain volume 1184 mL
+[DONE] CODEX_0184_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0184_01
+
+[INFO] CODEX_0185_01: N4 + brain extraction (native space)
+[INFO] CODEX_0185_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0185_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0185_01: native brain volume 1555 mL
+[DONE] CODEX_0185_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0185_01
+
+[INFO] CODEX_0186_01: N4 + brain extraction (native space)
+[INFO] CODEX_0186_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0186_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0186_01: native brain volume 1360 mL
+[DONE] CODEX_0186_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0186_01
+
+[INFO] CODEX_0187_01: N4 + brain extraction (native space)
+[INFO] CODEX_0187_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0187_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0187_01: native brain volume 1518 mL
+[DONE] CODEX_0187_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0187_01
+
+[INFO] CODEX_0188_01: N4 + brain extraction (native space)
+[INFO] CODEX_0188_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0188_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0188_01: native brain volume 1547 mL
+[DONE] CODEX_0188_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0188_01
+
+[INFO] CODEX_0189_01: N4 + brain extraction (native space)
+[INFO] CODEX_0189_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0189_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0189_01: native brain volume 1726 mL
+[DONE] CODEX_0189_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0189_01
+
+[INFO] CODEX_0190_01: N4 + brain extraction (native space)
+[INFO] CODEX_0190_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0190_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0190_01: native brain volume 1726 mL
+[DONE] CODEX_0190_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0190_01
+
+[INFO] CODEX_0191_01: N4 + brain extraction (native space)
+[INFO] CODEX_0191_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0191_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0191_01: native brain volume 1437 mL
+[DONE] CODEX_0191_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0191_01
+
+[INFO] CODEX_0192_01: N4 + brain extraction (native space)
+[INFO] CODEX_0192_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0192_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0192_01: native brain volume 1557 mL
+[DONE] CODEX_0192_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0192_01
+
+[INFO] CODEX_0193_01: N4 + brain extraction (native space)
+[INFO] CODEX_0193_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0193_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0193_01: native brain volume 1580 mL
+[DONE] CODEX_0193_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0193_01
+
+[INFO] CODEX_0194_01: N4 + brain extraction (native space)
+[INFO] CODEX_0194_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0194_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0194_01: native brain volume 1532 mL
+[DONE] CODEX_0194_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0194_01
+
+[INFO] CODEX_0195_01: N4 + brain extraction (native space)
+[INFO] CODEX_0195_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0195_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0195_01: native brain volume 1610 mL
+[DONE] CODEX_0195_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0195_01
+
+[INFO] CODEX_0196_01: N4 + brain extraction (native space)
+[INFO] CODEX_0196_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0196_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0196_01: native brain volume 1558 mL
+[DONE] CODEX_0196_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0196_01
+
+[INFO] CODEX_0197_01: N4 + brain extraction (native space)
+[INFO] CODEX_0197_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0197_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0197_01: native brain volume 1716 mL
+[DONE] CODEX_0197_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0197_01
+
+[INFO] CODEX_0198_01: N4 + brain extraction (native space)
+[INFO] CODEX_0198_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0198_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0198_01: native brain volume 1684 mL
+[DONE] CODEX_0198_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0198_01
+
+[INFO] CODEX_0199_01: N4 + brain extraction (native space)
+[INFO] CODEX_0199_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0199_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0199_01: native brain volume 1463 mL
+[DONE] CODEX_0199_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0199_01
+
+[INFO] CODEX_0200_01: N4 + brain extraction (native space)
+[INFO] CODEX_0200_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0200_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0200_01: native brain volume 1459 mL
+[DONE] CODEX_0200_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0200_01
+
+[INFO] CODEX_0201_01: N4 + brain extraction (native space)
+[INFO] CODEX_0201_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0201_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0201_01: native brain volume 1385 mL
+[DONE] CODEX_0201_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0201_01
+
+[INFO] CODEX_0202_01: N4 + brain extraction (native space)
+[INFO] CODEX_0202_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0202_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0202_01: native brain volume 1538 mL
+[DONE] CODEX_0202_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0202_01
+
+[INFO] CODEX_0203_01: N4 + brain extraction (native space)
+[INFO] CODEX_0203_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0203_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0203_01: native brain volume 1351 mL
+[DONE] CODEX_0203_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0203_01
+
+[INFO] CODEX_0204_01: N4 + brain extraction (native space)
+[INFO] CODEX_0204_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0204_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0204_01: native brain volume 1376 mL
+[DONE] CODEX_0204_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0204_01
+
+[INFO] CODEX_0205_01: N4 + brain extraction (native space)
+[INFO] CODEX_0205_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0205_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0205_01: native brain volume 1533 mL
+[DONE] CODEX_0205_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0205_01
+
+[INFO] CODEX_0206_01: N4 + brain extraction (native space)
+[INFO] CODEX_0206_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0206_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0206_01: native brain volume 1429 mL
+[DONE] CODEX_0206_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0206_01
+
+[INFO] CODEX_0207_01: N4 + brain extraction (native space)
+[INFO] CODEX_0207_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0207_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0207_01: native brain volume 1478 mL
+[DONE] CODEX_0207_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0207_01
+
+[INFO] CODEX_0208_01: N4 + brain extraction (native space)
+[INFO] CODEX_0208_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0208_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0208_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0208_01: native brain volume 1300 mL
+[DONE] CODEX_0208_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0208_01
+
+[INFO] CODEX_0209_01: N4 + brain extraction (native space)
+[INFO] CODEX_0209_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0209_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0209_01: native brain volume 1717 mL
+[DONE] CODEX_0209_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0209_01
+
+[INFO] CODEX_0210_01: N4 + brain extraction (native space)
+[INFO] CODEX_0210_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0210_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0210_01: native brain volume 1527 mL
+[DONE] CODEX_0210_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0210_01
+
+[INFO] CODEX_0211_01: N4 + brain extraction (native space)
+[INFO] CODEX_0211_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0211_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0211_01: native brain volume 1418 mL
+[DONE] CODEX_0211_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0211_01
+
+[INFO] CODEX_0212_01: N4 + brain extraction (native space)
+[INFO] CODEX_0212_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0212_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0212_01: native brain volume 1355 mL
+[DONE] CODEX_0212_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0212_01
+
+[INFO] CODEX_0213_01: N4 + brain extraction (native space)
+[INFO] CODEX_0213_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0213_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0213_01: native brain volume 1518 mL
+[DONE] CODEX_0213_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0213_01
+
+[INFO] CODEX_0214_01: N4 + brain extraction (native space)
+[INFO] CODEX_0214_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0214_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0214_01: native brain volume 1405 mL
+[DONE] CODEX_0214_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0214_01
+
+[INFO] CODEX_0215_01: N4 + brain extraction (native space)
+[INFO] CODEX_0215_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0215_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0215_01: native brain volume 1470 mL
+[DONE] CODEX_0215_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0215_01
+
+[INFO] CODEX_0216_01: N4 + brain extraction (native space)
+[INFO] CODEX_0216_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0216_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0216_01: native brain volume 1420 mL
+[DONE] CODEX_0216_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0216_01
+
+[INFO] CODEX_0217_01: N4 + brain extraction (native space)
+[INFO] CODEX_0217_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0217_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0217_01: native brain volume 1141 mL
+[DONE] CODEX_0217_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0217_01
+
+[INFO] CODEX_0218_01: N4 + brain extraction (native space)
+[INFO] CODEX_0218_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0218_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0218_01: native brain volume 1370 mL
+[DONE] CODEX_0218_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0218_01
+
+[INFO] CODEX_0219_01: N4 + brain extraction (native space)
+[INFO] CODEX_0219_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0219_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0219_01: native brain volume 1350 mL
+[DONE] CODEX_0219_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0219_01
+
+[INFO] CODEX_0220_01: N4 + brain extraction (native space)
+[INFO] CODEX_0220_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0220_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0220_01: native brain volume 1329 mL
+[DONE] CODEX_0220_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0220_01
+
+[INFO] CODEX_0221_01: N4 + brain extraction (native space)
+[INFO] CODEX_0221_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0221_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0221_01: native brain volume 1270 mL
+[DONE] CODEX_0221_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0221_01
+
+[INFO] CODEX_0222_01: N4 + brain extraction (native space)
+[INFO] CODEX_0222_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0222_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0222_01: native brain volume 1292 mL
+[DONE] CODEX_0222_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0222_01
+
+[INFO] CODEX_0223_01: N4 + brain extraction (native space)
+[INFO] CODEX_0223_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0223_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0223_01: native brain volume 1305 mL
+[DONE] CODEX_0223_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0223_01
+
+[INFO] CODEX_0224_01: N4 + brain extraction (native space)
+[INFO] CODEX_0224_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0224_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0224_01: native brain volume 1438 mL
+[DONE] CODEX_0224_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0224_01
+
+[INFO] CODEX_0225_01: N4 + brain extraction (native space)
+[INFO] CODEX_0225_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0225_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0225_01: native brain volume 1244 mL
+[DONE] CODEX_0225_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0225_01
+
+[INFO] CODEX_0226_01: N4 + brain extraction (native space)
+[INFO] CODEX_0226_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0226_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0226_01: native brain volume 1474 mL
+[DONE] CODEX_0226_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0226_01
+
+[INFO] CODEX_0227_01: N4 + brain extraction (native space)
+[INFO] CODEX_0227_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0227_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0227_01: native brain volume 1423 mL
+[DONE] CODEX_0227_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0227_01
+
+[INFO] CODEX_0228_01: N4 + brain extraction (native space)
+[INFO] CODEX_0228_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0228_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0228_01: native brain volume 1518 mL
+[DONE] CODEX_0228_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0228_01
+
+[INFO] CODEX_0229_01: N4 + brain extraction (native space)
+[INFO] CODEX_0229_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0229_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0229_01: native brain volume 1396 mL
+[DONE] CODEX_0229_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0229_01
+
+[INFO] CODEX_0230_01: N4 + brain extraction (native space)
+[INFO] CODEX_0230_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0230_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0230_01: native brain volume 1307 mL
+[DONE] CODEX_0230_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0230_01
+
+[INFO] CODEX_0231_01: N4 + brain extraction (native space)
+[INFO] CODEX_0231_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0231_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0231_01: native brain volume 1498 mL
+[DONE] CODEX_0231_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0231_01
+
+[INFO] CODEX_0232_01: N4 + brain extraction (native space)
+[INFO] CODEX_0232_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0232_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0232_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0232_01: native brain volume 1171 mL
+[DONE] CODEX_0232_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0232_01
+
+[INFO] CODEX_0233_01: N4 + brain extraction (native space)
+[INFO] CODEX_0233_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0233_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0233_01: native brain volume 1604 mL
+[DONE] CODEX_0233_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0233_01
+
+[INFO] CODEX_0234_01: N4 + brain extraction (native space)
+[INFO] CODEX_0234_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0234_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0234_01: native brain volume 1697 mL
+[DONE] CODEX_0234_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0234_01
+
+[INFO] CODEX_0235_01: N4 + brain extraction (native space)
+[INFO] CODEX_0235_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0235_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0235_01: native brain volume 1453 mL
+[DONE] CODEX_0235_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0235_01
+
+[INFO] CODEX_0236_01: N4 + brain extraction (native space)
+[INFO] CODEX_0236_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0236_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0236_01: native brain volume 1431 mL
+[DONE] CODEX_0236_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0236_01
+
+[INFO] CODEX_0237_01: N4 + brain extraction (native space)
+[INFO] CODEX_0237_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0237_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0237_01: native brain volume 1326 mL
+[DONE] CODEX_0237_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0237_01
+
+[INFO] CODEX_0238_01: N4 + brain extraction (native space)
+[INFO] CODEX_0238_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0238_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0238_01: native brain volume 1497 mL
+[DONE] CODEX_0238_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0238_01
+
+[INFO] CODEX_0239_01: N4 + brain extraction (native space)
+[INFO] CODEX_0239_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0239_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0239_01: native brain volume 1552 mL
+[DONE] CODEX_0239_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0239_01
+
+[INFO] CODEX_0240_01: N4 + brain extraction (native space)
+[INFO] CODEX_0240_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0240_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0240_01: native brain volume 1654 mL
+[DONE] CODEX_0240_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0240_01
+
+[INFO] CODEX_0241_01: N4 + brain extraction (native space)
+[INFO] CODEX_0241_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0241_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0241_01: native brain volume 1339 mL
+[DONE] CODEX_0241_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0241_01
+
+[INFO] CODEX_0242_01: N4 + brain extraction (native space)
+[INFO] CODEX_0242_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0242_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0242_01: native brain volume 1441 mL
+[DONE] CODEX_0242_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0242_01
+
+[INFO] CODEX_0243_01: N4 + brain extraction (native space)
+[INFO] CODEX_0243_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0243_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0243_01: native brain volume 1423 mL
+[DONE] CODEX_0243_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0243_01
+
+[INFO] CODEX_0244_01: N4 + brain extraction (native space)
+[INFO] CODEX_0244_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0244_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0244_01: native brain volume 1477 mL
+[DONE] CODEX_0244_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0244_01
+
+[INFO] CODEX_0245_01: N4 + brain extraction (native space)
+[INFO] CODEX_0245_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0245_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0245_01: native brain volume 1607 mL
+[DONE] CODEX_0245_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0245_01
+
+[INFO] CODEX_0246_01: N4 + brain extraction (native space)
+[INFO] CODEX_0246_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0246_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0246_01: native brain volume 1278 mL
+[DONE] CODEX_0246_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0246_01
+
+[INFO] CODEX_0247_01: N4 + brain extraction (native space)
+[INFO] CODEX_0247_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0247_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0247_01: native brain volume 1339 mL
+[DONE] CODEX_0247_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0247_01
+
+[INFO] CODEX_0248_01: N4 + brain extraction (native space)
+[INFO] CODEX_0248_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0248_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0248_01: native brain volume 1382 mL
+[DONE] CODEX_0248_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0248_01
+
+[INFO] CODEX_0249_01: N4 + brain extraction (native space)
+[INFO] CODEX_0249_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0249_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0249_01: native brain volume 1443 mL
+[DONE] CODEX_0249_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0249_01
+
+[INFO] CODEX_0250_01: N4 + brain extraction (native space)
+[INFO] CODEX_0250_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0250_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0250_01: native brain volume 1235 mL
+[DONE] CODEX_0250_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0250_01
+
+[INFO] CODEX_0251_01: N4 + brain extraction (native space)
+[INFO] CODEX_0251_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0251_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0251_01: native brain volume 1376 mL
+[DONE] CODEX_0251_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0251_01
+
+[INFO] CODEX_0252_01: N4 + brain extraction (native space)
+[INFO] CODEX_0252_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0252_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0252_01: native brain volume 1605 mL
+[DONE] CODEX_0252_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0252_01
+
+[INFO] CODEX_0253_01: N4 + brain extraction (native space)
+[INFO] CODEX_0253_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0253_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0253_01: native brain volume 1591 mL
+[DONE] CODEX_0253_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0253_01
+
+[INFO] CODEX_0254_01: N4 + brain extraction (native space)
+[INFO] CODEX_0254_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0254_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0254_01: native brain volume 1359 mL
+[DONE] CODEX_0254_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0254_01
+
+[INFO] CODEX_0255_01: N4 + brain extraction (native space)
+[INFO] CODEX_0255_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0255_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0255_01: native brain volume 1500 mL
+[DONE] CODEX_0255_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0255_01
+
+[INFO] CODEX_0256_01: N4 + brain extraction (native space)
+[INFO] CODEX_0256_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0256_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0256_01: native brain volume 1339 mL
+[DONE] CODEX_0256_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0256_01
+
+[INFO] CODEX_0257_01: N4 + brain extraction (native space)
+[INFO] CODEX_0257_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0257_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0257_01: native brain volume 1538 mL
+[DONE] CODEX_0257_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0257_01
+
+[INFO] CODEX_0258_01: N4 + brain extraction (native space)
+[INFO] CODEX_0258_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0258_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0258_01: native brain volume 1222 mL
+[DONE] CODEX_0258_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0258_01
+
+[INFO] CODEX_0259_01: N4 + brain extraction (native space)
+[INFO] CODEX_0259_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0259_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0259_01: native brain volume 1322 mL
+[DONE] CODEX_0259_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0259_01
+
+[INFO] CODEX_0260_01: N4 + brain extraction (native space)
+[INFO] CODEX_0260_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0260_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0260_01: native brain volume 1467 mL
+[DONE] CODEX_0260_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0260_01
+
+[INFO] CODEX_0261_01: N4 + brain extraction (native space)
+[INFO] CODEX_0261_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0261_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0261_01: native brain volume 1643 mL
+[DONE] CODEX_0261_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0261_01
+
+[INFO] CODEX_0262_01: N4 + brain extraction (native space)
+[INFO] CODEX_0262_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0262_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0262_01: native brain volume 1290 mL
+[DONE] CODEX_0262_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0262_01
+
+[INFO] CODEX_0263_01: N4 + brain extraction (native space)
+[INFO] CODEX_0263_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0263_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0263_01: native brain volume 1564 mL
+[DONE] CODEX_0263_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0263_01
+
+[INFO] CODEX_0264_01: N4 + brain extraction (native space)
+[INFO] CODEX_0264_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0264_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0264_01: native brain volume 1410 mL
+[DONE] CODEX_0264_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0264_01
+
+[INFO] CODEX_0265_01: N4 + brain extraction (native space)
+[INFO] CODEX_0265_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0265_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0265_01: native brain volume 1351 mL
+[DONE] CODEX_0265_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0265_01
+
+[INFO] CODEX_0266_01: N4 + brain extraction (native space)
+[INFO] CODEX_0266_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0266_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0266_01: native brain volume 1522 mL
+[DONE] CODEX_0266_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0266_01
+
+[INFO] CODEX_0267_01: N4 + brain extraction (native space)
+[INFO] CODEX_0267_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0267_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0267_01: native brain volume 1377 mL
+[DONE] CODEX_0267_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0267_01
+
+[INFO] CODEX_0268_01: N4 + brain extraction (native space)
+[INFO] CODEX_0268_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0268_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0268_01: native brain volume 1252 mL
+[DONE] CODEX_0268_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0268_01
+
+[INFO] CODEX_0269_01: N4 + brain extraction (native space)
+[INFO] CODEX_0269_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0269_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0269_01: native brain volume 1476 mL
+[DONE] CODEX_0269_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0269_01
+
+[INFO] CODEX_0270_01: N4 + brain extraction (native space)
+[INFO] CODEX_0270_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0270_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0270_01: native brain volume 1379 mL
+[DONE] CODEX_0270_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0270_01
+
+[INFO] CODEX_0271_01: N4 + brain extraction (native space)
+[INFO] CODEX_0271_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0271_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0271_01: native brain volume 1288 mL
+[DONE] CODEX_0271_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0271_01
+
+[INFO] CODEX_0272_01: N4 + brain extraction (native space)
+[INFO] CODEX_0272_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0272_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0272_01: native brain volume 1635 mL
+[DONE] CODEX_0272_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0272_01
+
+[INFO] CODEX_0273_01: N4 + brain extraction (native space)
+[INFO] CODEX_0273_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0273_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0273_01: native brain volume 1407 mL
+[DONE] CODEX_0273_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0273_01
+
+[INFO] CODEX_0274_01: N4 + brain extraction (native space)
+[INFO] CODEX_0274_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0274_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0274_01: native brain volume 1438 mL
+[DONE] CODEX_0274_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0274_01
+
+[INFO] CODEX_0275_01: N4 + brain extraction (native space)
+[INFO] CODEX_0275_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0275_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0275_01: native brain volume 1358 mL
+[DONE] CODEX_0275_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0275_01
+
+[INFO] CODEX_0276_01: N4 + brain extraction (native space)
+[INFO] CODEX_0276_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0276_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0276_01: native brain volume 1497 mL
+[DONE] CODEX_0276_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0276_01
+
+[INFO] CODEX_0277_01: N4 + brain extraction (native space)
+[INFO] CODEX_0277_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0277_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0277_01: native brain volume 1261 mL
+[DONE] CODEX_0277_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0277_01
+
+[INFO] CODEX_0278_01: N4 + brain extraction (native space)
+[INFO] CODEX_0278_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0278_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0278_01: native brain volume 1695 mL
+[DONE] CODEX_0278_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0278_01
+
+[INFO] CODEX_0279_01: N4 + brain extraction (native space)
+[INFO] CODEX_0279_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0279_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0279_01: native brain volume 1660 mL
+[DONE] CODEX_0279_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0279_01
+
+[INFO] CODEX_0280_01: N4 + brain extraction (native space)
+[INFO] CODEX_0280_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0280_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0280_01: native brain volume 1470 mL
+[DONE] CODEX_0280_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0280_01
+
+[INFO] CODEX_0281_01: N4 + brain extraction (native space)
+[INFO] CODEX_0281_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0281_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0281_01: native brain volume 1542 mL
+[DONE] CODEX_0281_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0281_01
+
+[INFO] CODEX_0282_01: N4 + brain extraction (native space)
+[INFO] CODEX_0282_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0282_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0282_01: native brain volume 1475 mL
+[DONE] CODEX_0282_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0282_01
+
+[INFO] CODEX_0283_01: N4 + brain extraction (native space)
+[INFO] CODEX_0283_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0283_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0283_01: native brain volume 1323 mL
+[DONE] CODEX_0283_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0283_01
+
+[INFO] CODEX_0284_01: N4 + brain extraction (native space)
+[INFO] CODEX_0284_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0284_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0284_01: native brain volume 1377 mL
+[DONE] CODEX_0284_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0284_01
+
+[INFO] CODEX_0285_01: N4 + brain extraction (native space)
+[INFO] CODEX_0285_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0285_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0285_01: native brain volume 1330 mL
+[DONE] CODEX_0285_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0285_01
+
+[INFO] CODEX_0286_01: N4 + brain extraction (native space)
+[INFO] CODEX_0286_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0286_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0286_01: native brain volume 1417 mL
+[DONE] CODEX_0286_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0286_01
+
+[INFO] CODEX_0287_01: N4 + brain extraction (native space)
+[INFO] CODEX_0287_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0287_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0287_01: native brain volume 1338 mL
+[DONE] CODEX_0287_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0287_01
+
+[INFO] CODEX_0288_01: N4 + brain extraction (native space)
+[INFO] CODEX_0288_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0288_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0288_01: native brain volume 1269 mL
+[DONE] CODEX_0288_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0288_01
+
+[INFO] CODEX_0289_01: N4 + brain extraction (native space)
+[INFO] CODEX_0289_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0289_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0289_01: native brain volume 1275 mL
+[DONE] CODEX_0289_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0289_01
+
+[INFO] CODEX_0290_01: N4 + brain extraction (native space)
+[INFO] CODEX_0290_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0290_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0290_01: native brain volume 1411 mL
+[DONE] CODEX_0290_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0290_01
+
+[INFO] CODEX_0291_01: N4 + brain extraction (native space)
+[INFO] CODEX_0291_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0291_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0291_01: native brain volume 1261 mL
+[DONE] CODEX_0291_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0291_01
+
+[INFO] CODEX_0292_01: N4 + brain extraction (native space)
+[INFO] CODEX_0292_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0292_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0292_01: native brain volume 1558 mL
+[DONE] CODEX_0292_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0292_01
+
+[INFO] CODEX_0293_01: N4 + brain extraction (native space)
+[INFO] CODEX_0293_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0293_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0293_01: native brain volume 1453 mL
+[DONE] CODEX_0293_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0293_01
+
+[INFO] CODEX_0294_01: N4 + brain extraction (native space)
+[INFO] CODEX_0294_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0294_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0294_01: native brain volume 1568 mL
+[DONE] CODEX_0294_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0294_01
+
+[SKIP] Missing files in: CODEX_0295_01
+[INFO] CODEX_0296_01: N4 + brain extraction (native space)
+[INFO] CODEX_0296_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0296_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0296_01: native brain volume 1610 mL
+[DONE] CODEX_0296_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0296_01
+
+[INFO] CODEX_0297_01: N4 + brain extraction (native space)
+[INFO] CODEX_0297_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0297_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0297_01: native brain volume 1649 mL
+[DONE] CODEX_0297_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0297_01
+
+[INFO] CODEX_0298_01: N4 + brain extraction (native space)
+[INFO] CODEX_0298_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0298_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0298_01: native brain volume 1512 mL
+[DONE] CODEX_0298_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0298_01
+
+[INFO] CODEX_0299_01: N4 + brain extraction (native space)
+[INFO] CODEX_0299_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0299_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0299_01: native brain volume 1269 mL
+[DONE] CODEX_0299_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0299_01
+
+[INFO] CODEX_0300_01: N4 + brain extraction (native space)
+[INFO] CODEX_0300_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0300_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0300_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0300_01: native brain volume 1213 mL
+[DONE] CODEX_0300_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0300_01
+
+[INFO] CODEX_0301_01: N4 + brain extraction (native space)
+[INFO] CODEX_0301_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0301_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0301_01: native brain volume 1309 mL
+[DONE] CODEX_0301_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0301_01
+
+[INFO] CODEX_0302_01: N4 + brain extraction (native space)
+[INFO] CODEX_0302_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0302_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0302_01: native brain volume 1157 mL
+[DONE] CODEX_0302_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0302_01
+
+[INFO] CODEX_0303_01: N4 + brain extraction (native space)
+[INFO] CODEX_0303_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0303_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0303_01: native brain volume 1240 mL
+[DONE] CODEX_0303_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0303_01
+
+[INFO] CODEX_0304_01: N4 + brain extraction (native space)
+[INFO] CODEX_0304_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0304_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0304_01: native brain volume 1462 mL
+[DONE] CODEX_0304_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0304_01
+
+[INFO] CODEX_0305_01: N4 + brain extraction (native space)
+[INFO] CODEX_0305_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0305_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0305_01: native brain volume 1341 mL
+[DONE] CODEX_0305_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0305_01
+
+[INFO] CODEX_0306_01: N4 + brain extraction (native space)
+[INFO] CODEX_0306_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0306_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0306_01: native brain volume 1492 mL
+[DONE] CODEX_0306_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0306_01
+
+[INFO] CODEX_0307_01: N4 + brain extraction (native space)
+[INFO] CODEX_0307_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0307_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0307_01: native brain volume 1357 mL
+[DONE] CODEX_0307_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0307_01
+
+[INFO] CODEX_0308_01: N4 + brain extraction (native space)
+[INFO] CODEX_0308_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0308_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0308_01: native brain volume 1482 mL
+[DONE] CODEX_0308_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0308_01
+
+[INFO] CODEX_0309_01: N4 + brain extraction (native space)
+[INFO] CODEX_0309_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0309_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0309_01: native brain volume 1628 mL
+[DONE] CODEX_0309_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0309_01
+
+[INFO] CODEX_0310_01: N4 + brain extraction (native space)
+[INFO] CODEX_0310_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0310_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0310_01: native brain volume 1213 mL
+[DONE] CODEX_0310_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0310_01
+
+[INFO] CODEX_0311_01: N4 + brain extraction (native space)
+[INFO] CODEX_0311_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0311_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0311_01: native brain volume 1245 mL
+[DONE] CODEX_0311_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0311_01
+
+[INFO] CODEX_0312_01: N4 + brain extraction (native space)
+[INFO] CODEX_0312_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0312_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0312_01: native brain volume 1410 mL
+[DONE] CODEX_0312_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0312_01
+
+[INFO] CODEX_0313_01: N4 + brain extraction (native space)
+[INFO] CODEX_0313_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0313_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0313_01: native brain volume 1357 mL
+[DONE] CODEX_0313_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0313_01
+
+[INFO] CODEX_0314_01: N4 + brain extraction (native space)
+[INFO] CODEX_0314_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0314_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0314_01: native brain volume 1245 mL
+[DONE] CODEX_0314_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0314_01
+
+[INFO] CODEX_0315_01: N4 + brain extraction (native space)
+[INFO] CODEX_0315_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0315_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0315_01: native brain volume 1331 mL
+[DONE] CODEX_0315_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0315_01
+
+[INFO] CODEX_0316_01: N4 + brain extraction (native space)
+[INFO] CODEX_0316_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0316_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0316_01: native brain volume 1471 mL
+[DONE] CODEX_0316_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0316_01
+
+[INFO] CODEX_0317_01: N4 + brain extraction (native space)
+[INFO] CODEX_0317_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0317_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0317_01: native brain volume 1258 mL
+[DONE] CODEX_0317_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0317_01
+
+[INFO] CODEX_0318_01: N4 + brain extraction (native space)
+[INFO] CODEX_0318_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0318_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0318_01: native brain volume 1166 mL
+[DONE] CODEX_0318_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0318_01
+
+[INFO] CODEX_0319_01: N4 + brain extraction (native space)
+[INFO] CODEX_0319_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0319_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0319_01: native brain volume 1371 mL
+[DONE] CODEX_0319_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0319_01
+
+[INFO] CODEX_0320_01: N4 + brain extraction (native space)
+[INFO] CODEX_0320_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0320_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0320_01: native brain volume 1416 mL
+[DONE] CODEX_0320_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0320_01
+
+[INFO] CODEX_0321_01: N4 + brain extraction (native space)
+[INFO] CODEX_0321_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0321_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0321_01: native brain volume 1413 mL
+[DONE] CODEX_0321_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0321_01
+
+[INFO] CODEX_0322_01: N4 + brain extraction (native space)
+[INFO] CODEX_0322_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0322_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0322_01: native brain volume 1587 mL
+[DONE] CODEX_0322_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0322_01
+
+[INFO] CODEX_0323_01: N4 + brain extraction (native space)
+[INFO] CODEX_0323_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0323_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0323_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0323_01: native brain volume 1364 mL
+[DONE] CODEX_0323_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0323_01
+
+[INFO] CODEX_0324_01: N4 + brain extraction (native space)
+[INFO] CODEX_0324_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0324_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0324_01: native brain volume 1445 mL
+[DONE] CODEX_0324_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0324_01
+
+[INFO] CODEX_0325_01: N4 + brain extraction (native space)
+[INFO] CODEX_0325_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0325_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0325_01: native brain volume 1615 mL
+[DONE] CODEX_0325_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0325_01
+
+[INFO] CODEX_0326_01: N4 + brain extraction (native space)
+[INFO] CODEX_0326_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0326_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0326_01: native brain volume 1489 mL
+[DONE] CODEX_0326_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0326_01
+
+[INFO] CODEX_0327_01: N4 + brain extraction (native space)
+[INFO] CODEX_0327_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0327_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0327_01: native brain volume 1303 mL
+[DONE] CODEX_0327_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0327_01
+
+[INFO] CODEX_0328_01: N4 + brain extraction (native space)
+[INFO] CODEX_0328_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0328_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0328_01: native brain volume 1244 mL
+[DONE] CODEX_0328_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0328_01
+
+[INFO] CODEX_0329_01: N4 + brain extraction (native space)
+[INFO] CODEX_0329_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0329_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0329_01: native brain volume 1423 mL
+[DONE] CODEX_0329_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0329_01
+
+[INFO] CODEX_0330_01: N4 + brain extraction (native space)
+[INFO] CODEX_0330_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0330_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0330_01: native brain volume 1301 mL
+[DONE] CODEX_0330_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0330_01
+
+[INFO] CODEX_0331_01: N4 + brain extraction (native space)
+[INFO] CODEX_0331_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0331_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0331_01: native brain volume 1305 mL
+[DONE] CODEX_0331_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0331_01
+
+[INFO] CODEX_0332_01: N4 + brain extraction (native space)
+[INFO] CODEX_0332_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0332_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0332_01: native brain volume 1224 mL
+[DONE] CODEX_0332_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0332_01
+
+[INFO] CODEX_0333_01: N4 + brain extraction (native space)
+[INFO] CODEX_0333_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0333_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0333_01: native brain volume 1309 mL
+[DONE] CODEX_0333_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0333_01
+
+[INFO] CODEX_0334_01: N4 + brain extraction (native space)
+[INFO] CODEX_0334_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0334_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0334_01: native brain volume 1697 mL
+[DONE] CODEX_0334_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0334_01
+
+[INFO] CODEX_0335_01: N4 + brain extraction (native space)
+[INFO] CODEX_0335_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0335_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0335_01: native brain volume 1466 mL
+[DONE] CODEX_0335_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0335_01
+
+[INFO] CODEX_0336_01: N4 + brain extraction (native space)
+[INFO] CODEX_0336_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0336_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0336_01: native brain volume 1327 mL
+[DONE] CODEX_0336_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0336_01
+
+[INFO] CODEX_0337_01: N4 + brain extraction (native space)
+[INFO] CODEX_0337_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0337_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0337_01: native brain volume 1259 mL
+[DONE] CODEX_0337_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0337_01
+
+[INFO] CODEX_0338_01: N4 + brain extraction (native space)
+[INFO] CODEX_0338_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0338_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0338_01: native brain volume 1593 mL
+[DONE] CODEX_0338_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0338_01
+
+[INFO] CODEX_0339_01: N4 + brain extraction (native space)
+[INFO] CODEX_0339_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0339_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0339_01: native brain volume 1394 mL
+[DONE] CODEX_0339_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0339_01
+
+[INFO] CODEX_0340_01: N4 + brain extraction (native space)
+[INFO] CODEX_0340_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0340_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0340_01: native brain volume 1279 mL
+[DONE] CODEX_0340_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0340_01
+
+[INFO] CODEX_0341_01: N4 + brain extraction (native space)
+[INFO] CODEX_0341_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0341_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0341_01: native brain volume 1455 mL
+[DONE] CODEX_0341_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0341_01
+
+[INFO] CODEX_0342_01: N4 + brain extraction (native space)
+[INFO] CODEX_0342_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0342_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0342_01: native brain volume 1358 mL
+[DONE] CODEX_0342_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0342_01
+
+[INFO] CODEX_0343_01: N4 + brain extraction (native space)
+[INFO] CODEX_0343_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0343_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0343_01: native brain volume 1256 mL
+[DONE] CODEX_0343_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0343_01
+
+[INFO] CODEX_0344_01: N4 + brain extraction (native space)
+[INFO] CODEX_0344_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0344_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0344_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0344_01: native brain volume 1351 mL
+[DONE] CODEX_0344_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0344_01
+
+[INFO] CODEX_0345_01: N4 + brain extraction (native space)
+[INFO] CODEX_0345_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0345_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0345_01: native brain volume 1225 mL
+[DONE] CODEX_0345_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0345_01
+
+[INFO] CODEX_0346_01: N4 + brain extraction (native space)
+[INFO] CODEX_0346_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0346_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0346_01: native brain volume 1352 mL
+[DONE] CODEX_0346_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0346_01
+
+[INFO] CODEX_0347_01: N4 + brain extraction (native space)
+[INFO] CODEX_0347_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0347_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0347_01: native brain volume 1306 mL
+[DONE] CODEX_0347_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0347_01
+
+[INFO] CODEX_0348_01: N4 + brain extraction (native space)
+[INFO] CODEX_0348_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0348_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0348_01: native brain volume 1552 mL
+[DONE] CODEX_0348_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0348_01
+
+[INFO] CODEX_0349_01: N4 + brain extraction (native space)
+[INFO] CODEX_0349_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0349_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0349_01: native brain volume 1325 mL
+[DONE] CODEX_0349_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0349_01
+
+[INFO] CODEX_0350_01: N4 + brain extraction (native space)
+[INFO] CODEX_0350_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0350_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0350_01: native brain volume 1583 mL
+[DONE] CODEX_0350_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0350_01
+
+[INFO] CODEX_0351_01: N4 + brain extraction (native space)
+[INFO] CODEX_0351_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0351_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0351_01: native brain volume 1335 mL
+[DONE] CODEX_0351_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0351_01
+
+[INFO] CODEX_0352_01: N4 + brain extraction (native space)
+[INFO] CODEX_0352_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0352_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0352_01: native brain volume 1430 mL
+[DONE] CODEX_0352_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0352_01
+
+[INFO] CODEX_0353_01: N4 + brain extraction (native space)
+[INFO] CODEX_0353_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0353_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0353_01: native brain volume 1439 mL
+[DONE] CODEX_0353_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0353_01
+
+[INFO] CODEX_0354_01: N4 + brain extraction (native space)
+[INFO] CODEX_0354_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0354_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0354_01: native brain volume 1308 mL
+[DONE] CODEX_0354_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0354_01
+
+[INFO] CODEX_0355_01: N4 + brain extraction (native space)
+[INFO] CODEX_0355_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0355_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0355_01: native brain volume 1313 mL
+[DONE] CODEX_0355_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0355_01
+
+[INFO] CODEX_0387_01: N4 + brain extraction (native space)
+[INFO] CODEX_0387_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0387_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0387_01: native brain volume 1583 mL
+[DONE] CODEX_0387_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0387_01
+
+[INFO] CODEX_0388_01: N4 + brain extraction (native space)
+[INFO] CODEX_0388_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0388_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0388_01: native brain volume 1354 mL
+[DONE] CODEX_0388_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0388_01
+
+[INFO] CODEX_0389_01: N4 + brain extraction (native space)
+[INFO] CODEX_0389_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0389_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0389_01: native brain volume 1270 mL
+[DONE] CODEX_0389_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0389_01
+
+[INFO] CODEX_0390_01: N4 + brain extraction (native space)
+[INFO] CODEX_0390_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0390_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0390_01: native brain volume 1193 mL
+[DONE] CODEX_0390_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0390_01
+
+[INFO] CODEX_0391_01: N4 + brain extraction (native space)
+[INFO] CODEX_0391_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0391_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0391_01: native brain volume 1483 mL
+[DONE] CODEX_0391_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0391_01
+
+[INFO] CODEX_0392_01: N4 + brain extraction (native space)
+[INFO] CODEX_0392_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0392_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0392_01: native brain volume 1528 mL
+[DONE] CODEX_0392_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0392_01
+
+[INFO] CODEX_0393_01: N4 + brain extraction (native space)
+[INFO] CODEX_0393_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0393_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0393_01: native brain volume 1234 mL
+[DONE] CODEX_0393_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0393_01
+
+[INFO] CODEX_0394_01: N4 + brain extraction (native space)
+[INFO] CODEX_0394_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0394_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0394_01: native brain volume 1593 mL
+[DONE] CODEX_0394_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0394_01
+
+[INFO] CODEX_0395_01: N4 + brain extraction (native space)
+[INFO] CODEX_0395_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0395_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0395_01: native brain volume 1429 mL
+[DONE] CODEX_0395_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0395_01
+
+[INFO] CODEX_0396_01: N4 + brain extraction (native space)
+[INFO] CODEX_0396_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0396_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0396_01: native brain volume 1434 mL
+[DONE] CODEX_0396_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0396_01
+
+[INFO] CODEX_0397_01: N4 + brain extraction (native space)
+[INFO] CODEX_0397_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0397_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0397_01: native brain volume 1472 mL
+[DONE] CODEX_0397_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0397_01
+
+[INFO] CODEX_0398_01: N4 + brain extraction (native space)
+[INFO] CODEX_0398_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0398_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0398_01: native brain volume 1366 mL
+[DONE] CODEX_0398_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0398_01
+
+[INFO] CODEX_0399_01: N4 + brain extraction (native space)
+[INFO] CODEX_0399_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0399_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0399_01: native brain volume 1728 mL
+[DONE] CODEX_0399_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0399_01
+
+[INFO] CODEX_0400_01: N4 + brain extraction (native space)
+[INFO] CODEX_0400_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0400_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0400_01: native brain volume 1130 mL
+[DONE] CODEX_0400_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0400_01
+
+[INFO] CODEX_0401_01: N4 + brain extraction (native space)
+[INFO] CODEX_0401_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0401_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0401_01: native brain volume 1545 mL
+[DONE] CODEX_0401_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0401_01
+
+[INFO] CODEX_0402_01: N4 + brain extraction (native space)
+[INFO] CODEX_0402_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0402_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0402_01: native brain volume 1286 mL
+[DONE] CODEX_0402_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0402_01
+
+[INFO] CODEX_0403_01: N4 + brain extraction (native space)
+[INFO] CODEX_0403_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0403_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0403_01: native brain volume 1430 mL
+[DONE] CODEX_0403_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0403_01
+
+[INFO] CODEX_0404_01: N4 + brain extraction (native space)
+[INFO] CODEX_0404_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0404_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0404_01: native brain volume 1347 mL
+[DONE] CODEX_0404_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0404_01
+
+[INFO] CODEX_0405_01: N4 + brain extraction (native space)
+[INFO] CODEX_0405_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0405_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0405_01: native brain volume 1503 mL
+[DONE] CODEX_0405_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0405_01
+
+[INFO] CODEX_0406_01: N4 + brain extraction (native space)
+[INFO] CODEX_0406_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0406_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0406_01: native brain volume 1598 mL
+[DONE] CODEX_0406_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0406_01
+
+[INFO] CODEX_0407_01: N4 + brain extraction (native space)
+[INFO] CODEX_0407_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0407_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0407_01: native brain volume 1348 mL
+[DONE] CODEX_0407_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0407_01
+
+[INFO] CODEX_0408_01: N4 + brain extraction (native space)
+[INFO] CODEX_0408_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0408_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0408_01: native brain volume 1354 mL
+[DONE] CODEX_0408_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0408_01
+
+[INFO] CODEX_0409_01: N4 + brain extraction (native space)
+[INFO] CODEX_0409_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0409_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0409_01: native brain volume 1383 mL
+[DONE] CODEX_0409_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0409_01
+
+[INFO] CODEX_0410_01: N4 + brain extraction (native space)
+[INFO] CODEX_0410_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0410_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0410_01: native brain volume 1437 mL
+[DONE] CODEX_0410_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0410_01
+
+[INFO] CODEX_0411_01: N4 + brain extraction (native space)
+[INFO] CODEX_0411_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0411_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0411_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0411_01: native brain volume 1385 mL
+[DONE] CODEX_0411_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0411_01
+
+[INFO] CODEX_0412_01: N4 + brain extraction (native space)
+[INFO] CODEX_0412_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0412_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0412_01: native brain volume 1524 mL
+[DONE] CODEX_0412_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0412_01
+
+[INFO] CODEX_0413_01: N4 + brain extraction (native space)
+[INFO] CODEX_0413_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0413_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0413_01: native brain volume 1330 mL
+[DONE] CODEX_0413_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0413_01
+
+[INFO] CODEX_0414_01: N4 + brain extraction (native space)
+[INFO] CODEX_0414_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0414_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0414_01: native brain volume 1451 mL
+[DONE] CODEX_0414_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0414_01
+
+[INFO] CODEX_0415_01: N4 + brain extraction (native space)
+[INFO] CODEX_0415_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0415_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0415_01: native brain volume 1322 mL
+[DONE] CODEX_0415_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0415_01
+
+[INFO] CODEX_0416_01: N4 + brain extraction (native space)
+[INFO] CODEX_0416_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0416_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0416_01: native brain volume 1430 mL
+[DONE] CODEX_0416_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0416_01
+
+[INFO] CODEX_0417_01: N4 + brain extraction (native space)
+[INFO] CODEX_0417_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0417_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0417_01: native brain volume 1815 mL
+[DONE] CODEX_0417_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0417_01
+
+[INFO] CODEX_0418_01: N4 + brain extraction (native space)
+[INFO] CODEX_0418_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0418_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0418_01: native brain volume 1480 mL
+[DONE] CODEX_0418_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0418_01
+
+[INFO] CODEX_0419_01: N4 + brain extraction (native space)
+[INFO] CODEX_0419_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0419_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0419_01: native brain volume 1427 mL
+[DONE] CODEX_0419_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0419_01
+
+[INFO] CODEX_0420_01: N4 + brain extraction (native space)
+[INFO] CODEX_0420_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0420_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0420_01: native brain volume 1445 mL
+[DONE] CODEX_0420_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0420_01
+
+[INFO] CODEX_0421_01: N4 + brain extraction (native space)
+[INFO] CODEX_0421_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0421_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0421_01: native brain volume 1440 mL
+[DONE] CODEX_0421_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0421_01
+
+[INFO] CODEX_0422_01: N4 + brain extraction (native space)
+[INFO] CODEX_0422_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0422_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0422_01: native brain volume 1375 mL
+[DONE] CODEX_0422_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0422_01
+
+[INFO] CODEX_0423_01: N4 + brain extraction (native space)
+[INFO] CODEX_0423_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0423_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0423_01: native brain volume 1489 mL
+[DONE] CODEX_0423_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0423_01
+
+[INFO] CODEX_0424_01: N4 + brain extraction (native space)
+[INFO] CODEX_0424_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0424_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0424_01: native brain volume 1265 mL
+[DONE] CODEX_0424_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0424_01
+
+[INFO] CODEX_0425_01: N4 + brain extraction (native space)
+[INFO] CODEX_0425_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0425_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0425_01: native brain volume 1315 mL
+[DONE] CODEX_0425_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0425_01
+
+[INFO] CODEX_0426_01: N4 + brain extraction (native space)
+[INFO] CODEX_0426_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0426_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0426_01: native brain volume 1477 mL
+[DONE] CODEX_0426_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0426_01
+
+[INFO] CODEX_0427_01: N4 + brain extraction (native space)
+[INFO] CODEX_0427_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0427_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0427_01: native brain volume 1267 mL
+[DONE] CODEX_0427_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0427_01
+
+[INFO] CODEX_0428_01: N4 + brain extraction (native space)
+[INFO] CODEX_0428_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0428_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0428_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0428_01: native brain volume 1583 mL
+[DONE] CODEX_0428_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0428_01
+
+[INFO] CODEX_0429_01: N4 + brain extraction (native space)
+[INFO] CODEX_0429_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0429_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0429_01: native brain volume 1346 mL
+[DONE] CODEX_0429_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0429_01
+
+[INFO] CODEX_0430_01: N4 + brain extraction (native space)
+[INFO] CODEX_0430_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0430_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0430_01: native brain volume 1379 mL
+[DONE] CODEX_0430_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0430_01
+
+[INFO] CODEX_0431_01: N4 + brain extraction (native space)
+[INFO] CODEX_0431_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0431_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0431_01: native brain volume 1298 mL
+[DONE] CODEX_0431_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0431_01
+
+[INFO] CODEX_0432_01: N4 + brain extraction (native space)
+[INFO] CODEX_0432_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0432_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0432_01: native brain volume 1538 mL
+[DONE] CODEX_0432_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0432_01
+
+[INFO] CODEX_0433_01: N4 + brain extraction (native space)
+[INFO] CODEX_0433_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0433_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0433_01: native brain volume 1772 mL
+[DONE] CODEX_0433_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0433_01
+
+[INFO] CODEX_0434_01: N4 + brain extraction (native space)
+[INFO] CODEX_0434_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0434_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0434_01: native brain volume 1414 mL
+[DONE] CODEX_0434_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0434_01
+
+[INFO] CODEX_0435_01: N4 + brain extraction (native space)
+[INFO] CODEX_0435_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0435_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0435_01: native brain volume 1399 mL
+[DONE] CODEX_0435_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0435_01
+
+[INFO] CODEX_0436_01: N4 + brain extraction (native space)
+[INFO] CODEX_0436_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0436_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0436_01: native brain volume 1332 mL
+[DONE] CODEX_0436_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0436_01
+
+[INFO] CODEX_0437_01: N4 + brain extraction (native space)
+[INFO] CODEX_0437_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0437_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0437_01: native brain volume 1260 mL
+[DONE] CODEX_0437_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0437_01
+
+[INFO] CODEX_0438_01: N4 + brain extraction (native space)
+[INFO] CODEX_0438_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0438_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0438_01: native brain volume 1437 mL
+[DONE] CODEX_0438_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0438_01
+
+[INFO] CODEX_0439_01: N4 + brain extraction (native space)
+[INFO] CODEX_0439_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0439_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0439_01: native brain volume 1338 mL
+[DONE] CODEX_0439_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0439_01
+
+[INFO] CODEX_0440_01: N4 + brain extraction (native space)
+[INFO] CODEX_0440_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0440_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0440_01: native brain volume 1704 mL
+[DONE] CODEX_0440_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0440_01
+
+[INFO] CODEX_0441_01: N4 + brain extraction (native space)
+[INFO] CODEX_0441_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0441_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0441_01: native brain volume 1802 mL
+[DONE] CODEX_0441_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0441_01
+
+[INFO] CODEX_0442_01: N4 + brain extraction (native space)
+[INFO] CODEX_0442_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0442_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0442_01: native brain volume 1135 mL
+[DONE] CODEX_0442_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0442_01
+
+[INFO] CODEX_0443_01: N4 + brain extraction (native space)
+[INFO] CODEX_0443_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0443_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0443_01: native brain volume 1354 mL
+[DONE] CODEX_0443_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0443_01
+
+[INFO] CODEX_0444_01: N4 + brain extraction (native space)
+[INFO] CODEX_0444_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0444_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0444_01: native brain volume 1498 mL
+[DONE] CODEX_0444_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0444_01
+
+[INFO] CODEX_0445_01: N4 + brain extraction (native space)
+[INFO] CODEX_0445_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0445_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0445_01: native brain volume 1644 mL
+[DONE] CODEX_0445_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0445_01
+
+[INFO] CODEX_0446_01: N4 + brain extraction (native space)
+[INFO] CODEX_0446_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0446_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0446_01: native brain volume 1526 mL
+[DONE] CODEX_0446_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0446_01
+
+[INFO] CODEX_0447_01: N4 + brain extraction (native space)
+[INFO] CODEX_0447_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0447_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0447_01: native brain volume 1300 mL
+[DONE] CODEX_0447_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0447_01
+
+[INFO] CODEX_0448_01: N4 + brain extraction (native space)
+[INFO] CODEX_0448_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0448_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0448_01: native brain volume 1548 mL
+[DONE] CODEX_0448_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0448_01
+
+[INFO] CODEX_0449_01: N4 + brain extraction (native space)
+[INFO] CODEX_0449_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0449_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0449_01: native brain volume 1458 mL
+[DONE] CODEX_0449_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0449_01
+
+[INFO] CODEX_0450_01: N4 + brain extraction (native space)
+[INFO] CODEX_0450_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0450_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0450_01: native brain volume 1501 mL
+[DONE] CODEX_0450_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0450_01
+
+[INFO] CODEX_0452_01: N4 + brain extraction (native space)
+[INFO] CODEX_0452_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0452_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0452_01: native brain volume 1403 mL
+[DONE] CODEX_0452_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0452_01
+
+[INFO] CODEX_0453_01: N4 + brain extraction (native space)
+[INFO] CODEX_0453_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0453_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0453_01: native brain volume 1467 mL
+[DONE] CODEX_0453_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0453_01
+
+[INFO] CODEX_0454_01: N4 + brain extraction (native space)
+[INFO] CODEX_0454_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0454_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0454_01: native brain volume 1202 mL
+[DONE] CODEX_0454_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0454_01
+
+[INFO] CODEX_0455_01: N4 + brain extraction (native space)
+[INFO] CODEX_0455_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0455_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0455_01: native brain volume 1523 mL
+[DONE] CODEX_0455_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0455_01
+
+[INFO] CODEX_0456_01: N4 + brain extraction (native space)
+[INFO] CODEX_0456_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0456_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0456_01: native brain volume 1430 mL
+[DONE] CODEX_0456_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0456_01
+
+[INFO] CODEX_0457_01: N4 + brain extraction (native space)
+[INFO] CODEX_0457_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0457_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0457_01: native brain volume 1459 mL
+[DONE] CODEX_0457_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0457_01
+
+[INFO] CODEX_0458_01: N4 + brain extraction (native space)
+[INFO] CODEX_0458_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0458_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0458_01: native brain volume 1372 mL
+[DONE] CODEX_0458_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0458_01
+
+[INFO] CODEX_0459_01: N4 + brain extraction (native space)
+[INFO] CODEX_0459_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0459_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0459_01: native brain volume 1436 mL
+[DONE] CODEX_0459_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0459_01
+
+[INFO] CODEX_0460_01: N4 + brain extraction (native space)
+[INFO] CODEX_0460_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0460_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0460_01: native brain volume 1447 mL
+[DONE] CODEX_0460_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0460_01
+
+[INFO] CODEX_0461_01: N4 + brain extraction (native space)
+[INFO] CODEX_0461_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0461_01: registering MRE (mu) -> T1 (Rigid)
+[QC WARN] CODEX_0461_01: brain mask touches atlas grid edge ['z-'] -> probable FOV clipping (check cerebellum)
+[QC] CODEX_0461_01: native brain volume 1361 mL
+[DONE] CODEX_0461_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0461_01
+
+[INFO] CODEX_0462_01: N4 + brain extraction (native space)
+[INFO] CODEX_0462_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0462_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0462_01: native brain volume 1374 mL
+[DONE] CODEX_0462_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0462_01
+
+[INFO] CODEX_0463_01: N4 + brain extraction (native space)
+[INFO] CODEX_0463_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0463_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0463_01: native brain volume 1445 mL
+[DONE] CODEX_0463_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0463_01
+
+[INFO] CODEX_0464_01: N4 + brain extraction (native space)
+[INFO] CODEX_0464_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0464_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0464_01: native brain volume 1575 mL
+[DONE] CODEX_0464_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0464_01
+
+[INFO] CODEX_0465_01: N4 + brain extraction (native space)
+[INFO] CODEX_0465_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0465_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0465_01: native brain volume 1534 mL
+[DONE] CODEX_0465_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0465_01
+
+[INFO] CODEX_0466_01: N4 + brain extraction (native space)
+[INFO] CODEX_0466_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0466_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0466_01: native brain volume 1371 mL
+[DONE] CODEX_0466_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0466_01
+
+[INFO] CODEX_0467_01: N4 + brain extraction (native space)
+[INFO] CODEX_0467_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0467_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0467_01: native brain volume 1467 mL
+[DONE] CODEX_0467_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0467_01
+
+[INFO] CODEX_0468_01: N4 + brain extraction (native space)
+[INFO] CODEX_0468_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0468_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0468_01: native brain volume 1528 mL
+[DONE] CODEX_0468_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0468_01
+
+[INFO] CODEX_0469_01: N4 + brain extraction (native space)
+[INFO] CODEX_0469_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0469_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0469_01: native brain volume 1515 mL
+[DONE] CODEX_0469_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0469_01
+
+[INFO] CODEX_0470_01: N4 + brain extraction (native space)
+[INFO] CODEX_0470_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0470_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0470_01: native brain volume 1388 mL
+[DONE] CODEX_0470_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0470_01
+
+[INFO] CODEX_0471_01: N4 + brain extraction (native space)
+[INFO] CODEX_0471_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0471_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0471_01: native brain volume 1481 mL
+[DONE] CODEX_0471_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0471_01
+
+[INFO] CODEX_0472_01: N4 + brain extraction (native space)
+[INFO] CODEX_0472_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0472_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0472_01: native brain volume 1560 mL
+[DONE] CODEX_0472_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0472_01
+
+[INFO] CODEX_0473_01: N4 + brain extraction (native space)
+[INFO] CODEX_0473_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0473_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0473_01: native brain volume 1403 mL
+[DONE] CODEX_0473_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0473_01
+
+[INFO] CODEX_0474_01: N4 + brain extraction (native space)
+[INFO] CODEX_0474_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0474_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0474_01: native brain volume 1443 mL
+[DONE] CODEX_0474_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0474_01
+
+[INFO] CODEX_0475_01: N4 + brain extraction (native space)
+[INFO] CODEX_0475_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0475_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0475_01: native brain volume 1195 mL
+[DONE] CODEX_0475_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0475_01
+
+[INFO] CODEX_0476_01: N4 + brain extraction (native space)
+[INFO] CODEX_0476_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0476_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0476_01: native brain volume 1612 mL
+[DONE] CODEX_0476_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0476_01
+
+[INFO] CODEX_0477_01: N4 + brain extraction (native space)
+[INFO] CODEX_0477_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0477_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0477_01: native brain volume 1507 mL
+[DONE] CODEX_0477_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0477_01
+
+[INFO] CODEX_0478_01: N4 + brain extraction (native space)
+[INFO] CODEX_0478_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0478_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0478_01: native brain volume 1540 mL
+[DONE] CODEX_0478_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0478_01
+
+[INFO] CODEX_0479_01: N4 + brain extraction (native space)
+[INFO] CODEX_0479_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0479_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0479_01: native brain volume 1336 mL
+[DONE] CODEX_0479_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0479_01
+
+[INFO] CODEX_0480_01: N4 + brain extraction (native space)
+[INFO] CODEX_0480_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0480_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0480_01: native brain volume 1393 mL
+[DONE] CODEX_0480_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0480_01
+
+[INFO] CODEX_0481_01: N4 + brain extraction (native space)
+[INFO] CODEX_0481_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0481_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0481_01: native brain volume 1296 mL
+[DONE] CODEX_0481_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0481_01
+
+[INFO] CODEX_0482_01: N4 + brain extraction (native space)
+[INFO] CODEX_0482_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0482_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0482_01: native brain volume 1461 mL
+[DONE] CODEX_0482_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0482_01
+
+[INFO] CODEX_0483_01: N4 + brain extraction (native space)
+[INFO] CODEX_0483_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0483_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0483_01: native brain volume 1785 mL
+[DONE] CODEX_0483_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0483_01
+
+[INFO] CODEX_0484_01: N4 + brain extraction (native space)
+[INFO] CODEX_0484_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0484_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0484_01: native brain volume 1586 mL
+[DONE] CODEX_0484_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0484_01
+
+[INFO] CODEX_0485_01: N4 + brain extraction (native space)
+[INFO] CODEX_0485_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0485_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0485_01: native brain volume 1522 mL
+[DONE] CODEX_0485_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0485_01
+
+[INFO] CODEX_0486_01: N4 + brain extraction (native space)
+[INFO] CODEX_0486_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0486_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0486_01: native brain volume 1679 mL
+[DONE] CODEX_0486_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0486_01
+
+[INFO] CODEX_0487_01: N4 + brain extraction (native space)
+[INFO] CODEX_0487_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0487_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0487_01: native brain volume 1554 mL
+[DONE] CODEX_0487_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0487_01
+
+[INFO] CODEX_0488_01: N4 + brain extraction (native space)
+[INFO] CODEX_0488_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0488_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0488_01: native brain volume 1564 mL
+[DONE] CODEX_0488_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0488_01
+
+[INFO] CODEX_0489_01: N4 + brain extraction (native space)
+[INFO] CODEX_0489_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0489_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0489_01: native brain volume 1310 mL
+[DONE] CODEX_0489_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0489_01
+
+[INFO] CODEX_0490_01: N4 + brain extraction (native space)
+[INFO] CODEX_0490_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0490_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0490_01: native brain volume 1596 mL
+[DONE] CODEX_0490_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0490_01
+
+[INFO] CODEX_0491_01: N4 + brain extraction (native space)
+[INFO] CODEX_0491_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0491_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0491_01: native brain volume 1593 mL
+[DONE] CODEX_0491_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0491_01
+
+[INFO] CODEX_0492_01: N4 + brain extraction (native space)
+[INFO] CODEX_0492_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0492_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0492_01: native brain volume 1598 mL
+[DONE] CODEX_0492_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0492_01
+
+[INFO] CODEX_0493_01: N4 + brain extraction (native space)
+[INFO] CODEX_0493_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0493_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0493_01: native brain volume 1366 mL
+[DONE] CODEX_0493_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0493_01
+
+[INFO] CODEX_0494_01: N4 + brain extraction (native space)
+[INFO] CODEX_0494_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0494_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0494_01: native brain volume 1263 mL
+[DONE] CODEX_0494_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0494_01
+
+[INFO] CODEX_0495_01: N4 + brain extraction (native space)
+[INFO] CODEX_0495_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0495_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0495_01: native brain volume 1455 mL
+[DONE] CODEX_0495_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0495_01
+
+[INFO] CODEX_0496_01: N4 + brain extraction (native space)
+[INFO] CODEX_0496_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0496_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0496_01: native brain volume 1394 mL
+[DONE] CODEX_0496_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0496_01
+
+[INFO] CODEX_0497_01: N4 + brain extraction (native space)
+[INFO] CODEX_0497_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0497_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0497_01: native brain volume 1349 mL
+[DONE] CODEX_0497_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0497_01
+
+[INFO] CODEX_0498_01: N4 + brain extraction (native space)
+[INFO] CODEX_0498_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0498_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0498_01: native brain volume 1427 mL
+[DONE] CODEX_0498_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0498_01
+
+[INFO] CODEX_0499_01: N4 + brain extraction (native space)
+[INFO] CODEX_0499_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0499_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0499_01: native brain volume 1554 mL
+[DONE] CODEX_0499_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0499_01
+
+[INFO] CODEX_0505_01: N4 + brain extraction (native space)
+[INFO] CODEX_0505_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0505_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0505_01: native brain volume 1386 mL
+[DONE] CODEX_0505_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0505_01
+
+[INFO] CODEX_0506_01: N4 + brain extraction (native space)
+[INFO] CODEX_0506_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0506_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0506_01: native brain volume 1500 mL
+[DONE] CODEX_0506_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0506_01
+
+[INFO] CODEX_0507_01: N4 + brain extraction (native space)
+[INFO] CODEX_0507_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0507_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0507_01: native brain volume 1311 mL
+[DONE] CODEX_0507_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0507_01
+
+[INFO] CODEX_0508_01: N4 + brain extraction (native space)
+[INFO] CODEX_0508_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0508_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0508_01: native brain volume 1625 mL
+[DONE] CODEX_0508_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0508_01
+
+[INFO] CODEX_0509_01: N4 + brain extraction (native space)
+[INFO] CODEX_0509_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0509_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0509_01: native brain volume 1767 mL
+[DONE] CODEX_0509_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0509_01
+
+[INFO] CODEX_0510_01: N4 + brain extraction (native space)
+[INFO] CODEX_0510_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0510_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0510_01: native brain volume 1563 mL
+[DONE] CODEX_0510_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0510_01
+
+[INFO] CODEX_0513_01: N4 + brain extraction (native space)
+[INFO] CODEX_0513_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0513_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0513_01: native brain volume 1395 mL
+[DONE] CODEX_0513_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0513_01
+
+[INFO] CODEX_0514_01: N4 + brain extraction (native space)
+[INFO] CODEX_0514_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0514_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0514_01: native brain volume 1308 mL
+[DONE] CODEX_0514_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0514_01
+
+[INFO] CODEX_0515_01: N4 + brain extraction (native space)
+[INFO] CODEX_0515_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0515_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0515_01: native brain volume 1549 mL
+[DONE] CODEX_0515_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0515_01
+
+[INFO] CODEX_0516_01: N4 + brain extraction (native space)
+[INFO] CODEX_0516_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0516_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0516_01: native brain volume 1526 mL
+[DONE] CODEX_0516_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0516_01
+
+[INFO] CODEX_0517_01: N4 + brain extraction (native space)
+[INFO] CODEX_0517_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0517_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0517_01: native brain volume 1237 mL
+[DONE] CODEX_0517_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0517_01
+
+[INFO] CODEX_0518_01: N4 + brain extraction (native space)
+[INFO] CODEX_0518_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0518_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0518_01: native brain volume 1369 mL
+[DONE] CODEX_0518_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0518_01
+
+[INFO] CODEX_0519_01: N4 + brain extraction (native space)
+[INFO] CODEX_0519_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0519_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0519_01: native brain volume 1690 mL
+[DONE] CODEX_0519_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0519_01
+
+[INFO] CODEX_0520_01: N4 + brain extraction (native space)
+[INFO] CODEX_0520_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0520_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0520_01: native brain volume 1394 mL
+[DONE] CODEX_0520_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0520_01
+
+[INFO] CODEX_0521_01: N4 + brain extraction (native space)
+[INFO] CODEX_0521_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0521_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0521_01: native brain volume 1494 mL
+[DONE] CODEX_0521_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0521_01
+
+[INFO] CODEX_0522_01: N4 + brain extraction (native space)
+[INFO] CODEX_0522_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0522_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0522_01: native brain volume 1567 mL
+[DONE] CODEX_0522_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0522_01
+
+[INFO] CODEX_0523_01: N4 + brain extraction (native space)
+[INFO] CODEX_0523_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0523_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0523_01: native brain volume 1380 mL
+[DONE] CODEX_0523_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0523_01
+
+[INFO] CODEX_0524_01: N4 + brain extraction (native space)
+[INFO] CODEX_0524_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0524_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0524_01: native brain volume 1321 mL
+[DONE] CODEX_0524_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0524_01
+
+[INFO] CODEX_0525_01: N4 + brain extraction (native space)
+[INFO] CODEX_0525_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0525_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0525_01: native brain volume 1239 mL
+[DONE] CODEX_0525_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0525_01
+
+[INFO] CODEX_0526_01: N4 + brain extraction (native space)
+[INFO] CODEX_0526_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0526_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0526_01: native brain volume 1451 mL
+[DONE] CODEX_0526_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0526_01
+
+[INFO] CODEX_0527_01: N4 + brain extraction (native space)
+[INFO] CODEX_0527_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0527_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0527_01: native brain volume 1532 mL
+[DONE] CODEX_0527_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0527_01
+
+[INFO] CODEX_0528_01: N4 + brain extraction (native space)
+[INFO] CODEX_0528_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0528_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0528_01: native brain volume 1721 mL
+[DONE] CODEX_0528_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0528_01
+
+[INFO] CODEX_0529_01: N4 + brain extraction (native space)
+[INFO] CODEX_0529_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0529_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0529_01: native brain volume 1395 mL
+[DONE] CODEX_0529_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0529_01
+
+[INFO] CODEX_0530_01: N4 + brain extraction (native space)
+[INFO] CODEX_0530_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0530_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0530_01: native brain volume 1446 mL
+[DONE] CODEX_0530_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0530_01
+
+[INFO] CODEX_0531_01: N4 + brain extraction (native space)
+[INFO] CODEX_0531_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0531_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0531_01: native brain volume 1456 mL
+[DONE] CODEX_0531_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0531_01
+
+[INFO] CODEX_0532_01: N4 + brain extraction (native space)
+[INFO] CODEX_0532_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0532_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0532_01: native brain volume 1753 mL
+[DONE] CODEX_0532_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0532_01
+
+[INFO] CODEX_0533_01: N4 + brain extraction (native space)
+[INFO] CODEX_0533_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0533_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0533_01: native brain volume 1482 mL
+[DONE] CODEX_0533_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0533_01
+
+[INFO] CODEX_0534_01: N4 + brain extraction (native space)
+[INFO] CODEX_0534_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0534_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0534_01: native brain volume 1481 mL
+[DONE] CODEX_0534_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0534_01
+
+[INFO] CODEX_0535_01: N4 + brain extraction (native space)
+[INFO] CODEX_0535_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0535_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0535_01: native brain volume 1639 mL
+[DONE] CODEX_0535_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0535_01
+
+[INFO] CODEX_0536_01: N4 + brain extraction (native space)
+[INFO] CODEX_0536_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0536_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0536_01: native brain volume 1514 mL
+[DONE] CODEX_0536_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0536_01
+
+[INFO] CODEX_0545_01: N4 + brain extraction (native space)
+[INFO] CODEX_0545_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0545_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0545_01: native brain volume 1575 mL
+[DONE] CODEX_0545_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0545_01
+
+[INFO] CODEX_0546_01: N4 + brain extraction (native space)
+[INFO] CODEX_0546_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0546_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0546_01: native brain volume 1392 mL
+[DONE] CODEX_0546_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0546_01
+
+[INFO] CODEX_0547_01: N4 + brain extraction (native space)
+[INFO] CODEX_0547_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0547_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0547_01: native brain volume 1369 mL
+[DONE] CODEX_0547_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0547_01
+
+[INFO] CODEX_0548_01: N4 + brain extraction (native space)
+[INFO] CODEX_0548_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0548_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0548_01: native brain volume 1302 mL
+[DONE] CODEX_0548_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0548_01
+
+[INFO] CODEX_0549_01: N4 + brain extraction (native space)
+[INFO] CODEX_0549_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0549_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0549_01: native brain volume 1337 mL
+[DONE] CODEX_0549_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0549_01
+
+[INFO] CODEX_0550_01: N4 + brain extraction (native space)
+[INFO] CODEX_0550_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0550_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0550_01: native brain volume 1516 mL
+[DONE] CODEX_0550_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0550_01
+
+[INFO] CODEX_0551_01: N4 + brain extraction (native space)
+[INFO] CODEX_0551_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0551_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0551_01: native brain volume 1272 mL
+[DONE] CODEX_0551_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0551_01
+
+[INFO] CODEX_0552_01: N4 + brain extraction (native space)
+[INFO] CODEX_0552_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0552_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0552_01: native brain volume 1623 mL
+[DONE] CODEX_0552_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0552_01
+
+[INFO] CODEX_0553_01: N4 + brain extraction (native space)
+[INFO] CODEX_0553_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0553_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0553_01: native brain volume 1608 mL
+[DONE] CODEX_0553_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0553_01
+
+[INFO] CODEX_0554_01: N4 + brain extraction (native space)
+[INFO] CODEX_0554_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0554_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0554_01: native brain volume 1578 mL
+[DONE] CODEX_0554_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0554_01
+
+[INFO] CODEX_0555_01: N4 + brain extraction (native space)
+[INFO] CODEX_0555_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0555_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0555_01: native brain volume 1547 mL
+[DONE] CODEX_0555_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0555_01
+
+[INFO] CODEX_0556_01: N4 + brain extraction (native space)
+[INFO] CODEX_0556_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0556_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0556_01: native brain volume 1531 mL
+[DONE] CODEX_0556_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0556_01
+
+[INFO] CODEX_0557_01: N4 + brain extraction (native space)
+[INFO] CODEX_0557_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0557_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0557_01: native brain volume 1468 mL
+[DONE] CODEX_0557_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0557_01
+
+[INFO] CODEX_0558_01: N4 + brain extraction (native space)
+[INFO] CODEX_0558_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0558_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0558_01: native brain volume 1666 mL
+[DONE] CODEX_0558_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0558_01
+
+[INFO] CODEX_0559_01: N4 + brain extraction (native space)
+[INFO] CODEX_0559_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0559_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0559_01: native brain volume 1382 mL
+[DONE] CODEX_0559_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0559_01
+
+[INFO] CODEX_0560_01: N4 + brain extraction (native space)
+[INFO] CODEX_0560_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0560_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0560_01: native brain volume 1487 mL
+[DONE] CODEX_0560_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0560_01
+
+[INFO] CODEX_0561_01: N4 + brain extraction (native space)
+[INFO] CODEX_0561_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0561_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0561_01: native brain volume 1382 mL
+[DONE] CODEX_0561_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0561_01
+
+[INFO] CODEX_0562_01: N4 + brain extraction (native space)
+[INFO] CODEX_0562_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0562_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0562_01: native brain volume 1723 mL
+[DONE] CODEX_0562_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0562_01
+
+[INFO] CODEX_0563_01: N4 + brain extraction (native space)
+[INFO] CODEX_0563_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0563_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0563_01: native brain volume 1388 mL
+[DONE] CODEX_0563_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0563_01
+
+[INFO] CODEX_0564_01: N4 + brain extraction (native space)
+[INFO] CODEX_0564_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0564_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0564_01: native brain volume 1328 mL
+[DONE] CODEX_0564_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0564_01
+
+[INFO] CODEX_0565_01: N4 + brain extraction (native space)
+[INFO] CODEX_0565_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0565_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0565_01: native brain volume 1280 mL
+[DONE] CODEX_0565_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0565_01
+
+[INFO] CODEX_0566_01: N4 + brain extraction (native space)
+[INFO] CODEX_0566_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0566_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0566_01: native brain volume 1521 mL
+[DONE] CODEX_0566_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0566_01
+
+[INFO] CODEX_0567_01: N4 + brain extraction (native space)
+[INFO] CODEX_0567_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0567_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0567_01: native brain volume 1563 mL
+[DONE] CODEX_0567_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0567_01
+
+[INFO] CODEX_0568_01: N4 + brain extraction (native space)
+[INFO] CODEX_0568_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0568_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0568_01: native brain volume 1582 mL
+[DONE] CODEX_0568_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0568_01
+
+[INFO] CODEX_0569_01: N4 + brain extraction (native space)
+[INFO] CODEX_0569_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0569_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0569_01: native brain volume 1517 mL
+[DONE] CODEX_0569_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0569_01
+
+[INFO] CODEX_0570_01: N4 + brain extraction (native space)
+[INFO] CODEX_0570_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0570_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0570_01: native brain volume 1416 mL
+[DONE] CODEX_0570_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0570_01
+
+[INFO] CODEX_0571_01: N4 + brain extraction (native space)
+[INFO] CODEX_0571_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0571_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0571_01: native brain volume 1649 mL
+[DONE] CODEX_0571_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0571_01
+
+[INFO] CODEX_0572_01: N4 + brain extraction (native space)
+[INFO] CODEX_0572_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0572_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0572_01: native brain volume 1524 mL
+[DONE] CODEX_0572_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0572_01
+
+[INFO] CODEX_0573_01: N4 + brain extraction (native space)
+[INFO] CODEX_0573_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0573_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0573_01: native brain volume 1511 mL
+[DONE] CODEX_0573_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0573_01
+
+[INFO] CODEX_0574_01: N4 + brain extraction (native space)
+[INFO] CODEX_0574_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0574_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0574_01: native brain volume 1447 mL
+[DONE] CODEX_0574_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0574_01
+
+[INFO] CODEX_0575_01: N4 + brain extraction (native space)
+[INFO] CODEX_0575_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0575_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0575_01: native brain volume 1406 mL
+[DONE] CODEX_0575_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0575_01
+
+[INFO] CODEX_0576_01: N4 + brain extraction (native space)
+[INFO] CODEX_0576_01: registering T1 brain -> SRI24 (Affine)
+[INFO] CODEX_0576_01: registering MRE (mu) -> T1 (Rigid)
+[QC] CODEX_0576_01: native brain volume 1281 mL
+[DONE] CODEX_0576_01: outputs in /lustre/scratch/bakerh/mre_preprocessed/CODEX_0576_01
+
+[QC] Wrote /lustre/scratch/bakerh/mre_preprocessed/qc_sagittal.pdf (505 subjects)

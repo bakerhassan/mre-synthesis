@@ -1,0 +1,12 @@
+_target_: src.data.ixi.IXI3DDataModule
+
+data_dir: /lustre/scratch/bakerh/data/ixi_preprocessesed/
+rescale_factor: 1
+modalities: ["t1"]
+cropping_dims: [200, 200, 144]
+num_folds: ${num_folds}
+fold_idx: 0
+batch_size: 4
+num_workers: 4
+cache_rate: 1.0
+seed: ${seed}

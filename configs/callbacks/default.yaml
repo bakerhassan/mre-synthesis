@@ -1,0 +1,7 @@
+defaults:
+  - model_checkpoint
+  - model_summary
+  - rich_progress_bar
+  - grad_norm_callback
+  - learning_rate_logger_callback
+  - _self_

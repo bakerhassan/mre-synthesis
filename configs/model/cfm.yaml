@@ -1,0 +1,20 @@
+_target_: src.models.cfm_module.CFMModule
+vae_mre_checkpoint: /work/cniel/mre_synthesis2/logs/train/runs/2026-10-14_10-08-26/
+vae_t1_checkpoint: /work/cniel/mre_synthesis2/logs/train/runs/2026-10-12_09-10-09/
+# projector:
+prefix: 1
+lr: 1e-4
+sigma_min: 0.0
+weight_decay: 0
+model:
+  _target_: src.models.components.flow.SimpleTransformerAdaLN
+  in_channels: 32
+  cond_channels: 16
+  model_channels: 1152
+  #this is how model_channels calculated, start with head's dim, let's say 32, then since we use 3D rotatry the, 32*3 and then you multiply by the number of heads.
+  num_heads: 12
+  out_channels: 32
+  num_res_blocks: 5
+  DHW: [25,25,18]
+  p: 0
+
